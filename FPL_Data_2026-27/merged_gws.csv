@@ -673,6 +673,681 @@ Fofana,MID,Sunderland,5.4,0.0,0.3,a,0,0,0,0,0,0,0,0.03,0.42,0.45,4.44,0,0,0,0,0,
 J.Angulo,FWD,Sunderland,4.5,0.6,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.15,0,0,0,0,0,0,0,False,0.0,0.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,2361,6967,Spurs (Away),11
 Tutierov,MID,Sunderland,4.8,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.02,0.02,3.61,0,0,0,0,0,0,0,False,0.0,0.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,35,32,Spurs (Away),11
 Browne,MID,Sunderland,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,0,0,Spurs (Away),11
+Raya,GKP,Arsenal,6.2,42.8,2.5,a,18,0,0,0,0,0,0,0.01,0.0,0.01,10.41,0,0,0,0,0,0,1,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,3,0,1,56308,53478,Brentford (Home),13
+Arrizabalaga,GKP,Arsenal,4.9,0.1,0.2,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.26,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,485,2362,Brentford (Home),13
+Meslier,GKP,Arsenal,4.9,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,39,41,Brentford (Home),13
+Gabriel,DEF,Arsenal,8.1,27.3,2.8,a,18,0,0,0,0,1,0,0.29,1.47,1.76,10.67,0,0,0,0,0,0,1,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,3,0,1,70393,37511,Brentford (Home),13
+J.Timber,DEF,Arsenal,6.5,1.4,3.2,a,0,0,0,0,0,1,0,0.61,0.56,1.17,6.81,0,0,0,0,0,0,0,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,0,0,0,28492,3784,Brentford (Home),13
+Saliba,DEF,Arsenal,5.9,0.5,0.2,a,17,0,0,0,0,0,0,0.0,0.0,0.0,0.33,0,0,0,0,0,0,1,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,4,0,1,6286,3089,Brentford (Home),13
+Lewis-Skelly,MID,Arsenal,5.3,0.4,0.5,a,0,0,0,0,0,0,0,0.67,0.22,0.89,3.08,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,251,1031,Brentford (Home),13
+Calafiori,DEF,Arsenal,5.8,45.5,1.8,a,0,0,0,0,0,1,2,1.05,1.26,2.31,9.09,0,0,0,0,0,0,0,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,0,0,0,27870,270123,Brentford (Home),13
+Hincapie,DEF,Arsenal,5.2,0.7,0.8,a,0,0,0,0,0,0,0,0.02,0.02,0.04,1.39,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,400,751,Brentford (Home),13
+White,DEF,Arsenal,5.3,3.4,0.2,a,17,0,0,0,0,0,3,0.84,0.18,1.02,3.17,0,0,0,0,0,0,1,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,4,0,1,1293,25079,Brentford (Home),13
+Mosquera,DEF,Arsenal,5.1,1.0,0.0,a,0,0,0,0,0,0,0,0.01,0.0,0.01,0.53,0,0,0,0,0,0,0,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,0,0,0,135,1969,Brentford (Home),13
+Saka,MID,Arsenal,9.4,4.8,0.0,i,0,0,0,0,0,3,0,1.2,3.63,4.83,5.1,0,0,0,0,0,0,0,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,0,0,0,153,12384,Brentford (Home),13
+Rice,MID,Arsenal,7.5,12.2,1.5,a,0,0,0,0,0,0,5,2.48,0.59,3.07,8.57,0,0,0,0,0,0,0,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,0,0,0,6166,145205,Brentford (Home),13
+Eze,MID,Arsenal,6.2,1.0,4.0,a,0,0,0,0,0,1,1,0.35,0.72,1.07,4.02,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,1789,2561,Brentford (Home),13
+Ødegaard,MID,Arsenal,6.7,15.9,4.5,a,17,0,0,0,0,3,1,3.09,2.44,5.53,9.35,0,0,0,0,0,0,1,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,2,0,1,29775,110483,Brentford (Home),13
+Madueke,MID,Arsenal,6.2,0.9,4.8,a,10,0,0,0,0,2,1,1.91,1.38,3.29,6.33,0,0,0,0,0,0,1,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,3,0,1,17241,6533,Brentford (Home),13
+Merino,MID,Arsenal,5.6,0.4,1.5,a,0,0,0,0,0,0,1,0.63,0.84,1.47,3.15,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,425,572,Brentford (Home),13
+Martinelli,MID,Arsenal,6.3,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,0,29,Brentford (Home),13
+Zubimendi,MID,Arsenal,5.2,0.4,0.2,i,0,0,0,0,0,0,0,0.05,0.21,0.26,1.58,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,6,1103,Brentford (Home),13
+Dowman,MID,Arsenal,5.2,0.1,0.2,a,0,0,0,0,0,0,0,0.1,0.0,0.1,0.76,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,135,72,Brentford (Home),13
+Nwaneri,MID,Arsenal,5.4,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,0,2,Brentford (Home),13
+Fábio Vieira,MID,Arsenal,5.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,0,3,Brentford (Home),13
+Nelson,MID,Arsenal,5.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,0,0,Brentford (Home),13
+Gyökeres,FWD,Arsenal,7.0,2.8,0.8,a,0,0,0,0,0,0,1,0.5,0.87,1.37,2.39,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,1864,4879,Brentford (Home),13
+Havertz,FWD,Arsenal,7.4,5.8,3.8,a,0,0,0,0,0,4,1,0.78,3.45,4.23,9.08,0,0,0,0,0,0,0,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,0,0,0,29913,13979,Brentford (Home),13
+G.Jesus,FWD,Arsenal,5.9,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,0,64,Brentford (Home),13
+Konsa,DEF,Arsenal,4.9,24.8,2.5,a,0,0,0,0,0,1,0,0.06,0.64,0.7,9.81,0,0,0,0,0,0,0,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,0,0,0,48741,70847,Brentford (Home),13
+Bruno G.,MID,Arsenal,6.7,2.0,2.0,a,0,0,0,0,0,2,0,0.53,0.81,1.34,6.59,0,0,0,0,0,0,0,False,,,Brentford,0.0,0.0,0.0,0.0,0,0,0,1777,9367,Brentford (Home),13
+Tzolis,MID,Arsenal,6.1,3.6,1.2,a,0,0,0,0,0,0,2,1.09,0.44,1.53,5.0,0,0,0,0,0,0,0,False,0.0,0.0,Brentford,0.0,0.0,0.0,0.0,0,0,0,1848,11088,Brentford (Home),13
+M.Bizot,GKP,Aston Villa,4.5,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,3.77,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,89,236,Everton (Away),13
+Digne,DEF,Aston Villa,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,0,32,Everton (Away),13
+Cash,DEF,Aston Villa,4.3,3.1,0.2,a,12,0,0,0,1,0,0,0.28,0.21,0.49,12.84,0,0,0,0,0,0,1,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,-1,0,1,2103,8463,Everton (Away),13
+Mings,DEF,Aston Villa,4.5,0.4,0.0,a,0,0,0,0,0,0,0,0.03,0.2,0.23,6.48,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,435,1501,Everton (Away),13
+Pau,DEF,Aston Villa,4.4,0.4,3.5,a,11,0,0,0,1,0,1,0.52,0.79,1.31,14.48,0,0,0,0,0,0,1,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,-1,0,1,6312,2651,Everton (Away),13
+Bogarde,MID,Aston Villa,4.8,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.22,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,47,123,Everton (Away),13
+Maatsen,DEF,Aston Villa,4.4,0.5,1.8,a,0,0,0,0,0,0,0,0.73,0.5,1.23,15.8,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,2855,3367,Everton (Away),13
+Lindelöf,DEF,Aston Villa,4.5,0.7,1.5,a,4,0,0,0,0,0,0,0.19,0.47,0.66,20.28,0,0,0,0,0,0,1,True,,,Everton,0.0,0.0,0.0,0.0,5,0,1,2604,3832,Everton (Away),13
+A.García,DEF,Aston Villa,4.0,1.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,0,3011,Everton (Away),13
+Nedeljkovic,DEF,Aston Villa,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,0,142,Everton (Away),13
+Buendía,MID,Aston Villa,5.8,0.9,0.2,a,0,0,0,0,0,1,1,0.65,1.79,2.44,9.88,0,0,0,0,0,0,0,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,0,0,0,612,8787,Everton (Away),13
+Bailey,MID,Aston Villa,5.4,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,0,37,Everton (Away),13
+McGinn,MID,Aston Villa,5.5,4.5,3.2,a,16,0,0,0,1,2,4,1.35,3.43,4.78,17.4,0,0,0,0,0,0,1,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,3,0,1,10406,57058,Everton (Away),13
+Barkley,MID,Aston Villa,4.9,0.2,0.8,a,0,0,0,0,0,0,0,0.2,0.66,0.86,10.13,0,0,0,0,0,0,0,True,0.0,0.0,Everton,0.0,0.0,0.0,0.0,0,0,0,166,826,Everton (Away),13
+Kamara,MID,Aston Villa,5.0,0.4,2.8,a,4,0,0,0,0,0,1,0.43,0.45,0.88,19.6,0,0,0,0,0,0,1,True,,,Everton,0.0,0.0,0.0,0.0,4,0,1,945,2441,Everton (Away),13
+Onana,MID,Aston Villa,4.9,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,16,19,Everton (Away),13
+Iling Jr,MID,Aston Villa,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,0,1,Everton (Away),13
+Burrowes,MID,Aston Villa,4.3,0.5,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,520,1150,Everton (Away),13
+George Hemmings,MID,Aston Villa,4.3,0.6,0.2,a,0,0,0,0,0,0,0,0.18,0.07,0.25,7.57,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,1254,3676,Everton (Away),13
+Alysson,MID,Aston Villa,4.9,1.4,6.8,a,16,0,0,0,1,3,2,0.1,1.03,1.13,9.7,0,0,0,0,0,0,1,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,3,0,1,58398,4458,Everton (Away),13
+Manzambi,MID,Aston Villa,6.2,9.2,3.2,a,16,0,0,0,1,2,4,1.31,2.23,3.54,10.08,0,0,0,0,0,0,1,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,5,0,1,71348,27846,Everton (Away),13
+Gomes,MID,Aston Villa,5.5,0.1,3.2,a,16,0,0,0,1,1,1,0.36,0.31,0.67,9.95,0,0,0,0,0,0,1,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,9,0,1,1058,181,Everton (Away),13
+Watkins,FWD,Aston Villa,7.8,2.2,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,0,0,0,0,1002,Everton (Away),13
+Abraham,FWD,Aston Villa,5.5,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,2.69,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,293,683,Everton (Away),13
+Garnacho,MID,Aston Villa,5.6,0.3,0.0,a,0,0,0,0,0,0,0,0.05,0.09,0.14,0.49,0,0,0,0,0,0,0,True,0.0,0.0,Everton,0.0,0.0,0.0,0.0,0,0,0,184,505,Everton (Away),13
+N.Jackson,FWD,Aston Villa,7.3,36.0,4.0,a,19,0,0,0,1,6,1,1.15,3.96,5.11,12.26,0,0,0,0,0,0,1,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,5,0,1,77139,224903,Everton (Away),13
+Madjo,FWD,Aston Villa,5.3,0.1,0.8,a,0,0,0,0,0,0,0,0.0,0.0,0.0,1.8,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,126,596,Everton (Away),13
+Ruggeri,DEF,Aston Villa,4.3,0.1,0.0,i,0,0,0,0,0,0,0,0.02,0.03,0.05,2.48,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,10,124,Everton (Away),13
+Suzuki,GKP,Aston Villa,5.1,4.2,2.2,a,13,0,0,0,1,0,0,0.01,0.0,0.01,16.76,0,0,0,0,0,0,1,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,-1,0,1,18236,21873,Everton (Away),13
+Rowe,DEF,Aston Villa,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,97,267,Everton (Away),13
+Lynch,MID,Aston Villa,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Everton,0.0,0.0,0.0,0.0,0,0,0,0,63,Everton (Away),13
+Wan-Bissaka,DEF,Aston Villa,4.5,0.2,2.0,a,0,0,0,0,0,0,0,0.14,0.0,0.14,4.71,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,916,3461,Everton (Away),13
+Goretzka,MID,Aston Villa,5.9,0.1,2.5,a,0,0,0,0,0,1,0,0.24,0.65,0.89,5.24,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,409,671,Everton (Away),13
+Harwood-Bellis,DEF,Aston Villa,4.5,0.0,2.0,a,0,0,0,0,0,0,0,0.08,0.18,0.26,4.42,0,0,0,0,0,0,0,True,0.0,1.0,Everton,0.0,0.0,0.0,0.0,0,0,0,258,317,Everton (Away),13
+Mbaye,MID,Aston Villa,6.0,0.1,0.8,a,0,0,0,0,0,0,1,0.46,0.37,0.83,4.91,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,254,896,Everton (Away),13
+Wright,GKP,Aston Villa,4.0,0.4,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Everton,0.0,0.0,0.0,0.0,0,0,0,478,1253,Everton (Away),13
+Cissé,DEF,Aston Villa,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Everton,0.0,0.0,0.0,0.0,0,0,0,103,68,Everton (Away),13
+Petrović,GKP,Bournemouth,4.5,3.5,2.8,a,9,0,0,2,0,0,0,0.0,0.0,0.0,15.3,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,8,0,1,7699,7631,Brighton (Away),13
+Forster,GKP,Bournemouth,4.0,3.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,1071,7252,Brighton (Away),13
+Dennis,GKP,Bournemouth,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,0,212,Brighton (Away),13
+Hill,DEF,Bournemouth,5.7,6.2,5.8,a,13,0,0,0,0,0,1,0.99,0.4,1.39,15.3,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,3,0,1,88181,14019,Brighton (Away),13
+Truffert,DEF,Bournemouth,5.4,3.5,2.5,a,13,0,0,0,0,0,1,1.08,0.17,1.25,15.3,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,2,0,1,7030,10208,Brighton (Away),13
+Diakité,DEF,Bournemouth,4.9,0.1,0.8,a,0,0,0,0,0,0,0,0.0,0.0,0.0,1.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,296,289,Brighton (Away),13
+Milosavljević,DEF,Bournemouth,4.9,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,114,28,Brighton (Away),13
+Smith,DEF,Bournemouth,4.5,0.2,2.5,a,3,0,0,0,0,0,0,0.48,0.66,1.14,14.04,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,3,0,1,1272,892,Brighton (Away),13
+J.Araujo,DEF,Bournemouth,4.4,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,28,20,Brighton (Away),13
+Soler,DEF,Bournemouth,4.0,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,254,606,Brighton (Away),13
+Rayan,MID,Bournemouth,6.3,2.2,2.0,a,3,0,0,0,0,1,0,0.94,3.33,4.27,13.89,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,3,0,1,5625,20827,Brighton (Away),13
+Tavernier,MID,Bournemouth,6.9,36.7,5.2,a,0,0,0,0,0,6,1,2.56,4.64,7.2,14.27,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,235341,24784,Brighton (Away),13
+Scott,MID,Bournemouth,5.9,2.1,1.2,a,13,0,0,0,0,1,3,1.33,0.82,2.15,9.2,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,6,0,1,4051,2567,Brighton (Away),13
+Kluivert,MID,Bournemouth,5.9,1.1,3.8,s,0,0,0,0,0,3,2,0.56,2.71,3.27,7.04,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,3636,28817,Brighton (Away),13
+Cook,MID,Bournemouth,4.9,0.1,0.5,a,0,0,0,0,0,0,1,0.34,0.08,0.42,7.46,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,109,617,Brighton (Away),13
+Gannon-Doak,MID,Bournemouth,4.8,0.0,0.2,a,0,0,0,0,0,0,0,0.3,0.12,0.42,2.08,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,10,277,Brighton (Away),13
+Adams,MID,Bournemouth,5.0,0.3,2.2,a,13,0,0,0,0,0,0,0.18,0.18,0.36,9.91,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,6,0,1,561,1177,Brighton (Away),13
+Brooks,MID,Bournemouth,4.9,0.0,0.2,a,0,0,0,0,0,0,0,0.09,0.0,0.09,1.69,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,61,134,Brighton (Away),13
+Christie,MID,Bournemouth,5.0,0.1,2.8,a,0,0,0,0,0,0,1,0.95,1.07,2.02,5.58,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,325,401,Brighton (Away),13
+Tóth.A,MID,Bournemouth,4.9,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.56,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,8,27,Brighton (Away),13
+Adli,MID,Bournemouth,4.8,0.0,0.5,a,3,0,0,0,0,1,0,0.07,0.49,0.56,0.89,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,3,0,1,145,432,Brighton (Away),13
+Kroupi.Jr,MID,Bournemouth,7.3,0.7,0.8,a,13,0,0,0,0,0,1,0.32,0.6,0.92,4.01,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,3,0,1,9829,9286,Brighton (Away),13
+Evanilson,FWD,Bournemouth,6.7,30.5,5.8,a,13,0,0,0,0,6,5,1.23,5.61,6.84,13.81,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,1,0,1,217956,33071,Brighton (Away),13
+Enes Ünal,FWD,Bournemouth,5.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,0,6,Brighton (Away),13
+Rodríguez,FWD,Bournemouth,6.0,0.2,0.5,a,0,0,0,0,0,0,0,0.05,0.41,0.46,1.01,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,795,729,Brighton (Away),13
+Silva,DEF,Bournemouth,5.1,4.5,4.0,a,13,0,0,0,0,0,0,0.52,1.52,2.04,15.3,0,0,0,0,0,0,1,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,2,0,1,23639,9985,Brighton (Away),13
+Sanchez,DEF,Bournemouth,4.4,0.1,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,5,367,Brighton (Away),13
+Jebbison,FWD,Bournemouth,5.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.1,0.1,0.61,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,135,318,Brighton (Away),13
+Di Gregorio,GKP,Bournemouth,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Brighton,0.0,0.0,0.0,0.0,0,0,0,148,194,Brighton (Away),13
+Kelleher,GKP,Brentford,5.0,5.9,4.0,a,10,0,0,0,0,0,0,0.04,0.0,0.04,17.44,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,3,0,1,9659,13355,Arsenal (Away),13
+Valdimarsson,GKP,Brentford,4.4,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,99,198,Arsenal (Away),13
+Collins,DEF,Brentford,5.4,0.7,0.2,i,0,0,0,0,0,0,0,0.05,0.51,0.56,2.81,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,56,2185,Arsenal (Away),13
+Van den Berg,DEF,Brentford,4.9,0.2,3.8,a,13,0,0,0,0,0,0,0.22,0.16,0.38,8.35,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,3,0,1,4466,1527,Arsenal (Away),13
+Lewis-Potter,MID,Brentford,5.5,2.3,5.2,a,15,0,0,0,0,4,1,1.37,2.26,3.63,15.48,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,2,0,1,28953,16987,Arsenal (Away),13
+Ajer,DEF,Brentford,4.5,4.5,5.8,a,18,0,0,0,0,2,0,0.29,1.12,1.41,17.44,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,5,0,1,69856,11644,Arsenal (Away),13
+Kayode,DEF,Brentford,4.5,6.3,4.2,a,18,0,0,0,0,1,1,1.01,1.0,2.01,14.36,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,3,0,1,9024,12217,Arsenal (Away),13
+Henry,DEF,Brentford,4.3,0.1,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,11,337,Arsenal (Away),13
+Hickey,DEF,Brentford,4.4,0.1,0.0,i,0,0,0,0,0,0,0,0.08,0.08,0.16,6.4,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,7,296,Arsenal (Away),13
+Ji-soo,DEF,Brentford,4.4,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,27,44,Arsenal (Away),13
+Schuster,DEF,Brentford,4.4,0.3,0.0,a,0,0,0,0,0,0,1,0.54,0.1,0.64,5.81,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,72,1796,Arsenal (Away),13
+Schade,MID,Brentford,6.0,9.4,2.2,a,17,0,0,0,0,4,2,0.47,3.39,3.86,13.9,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,6,0,1,10373,138960,Arsenal (Away),13
+O.Dango,MID,Brentford,6.2,0.5,4.8,a,19,0,0,0,0,1,4,1.16,1.76,2.92,9.76,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,1,8835,1866,Arsenal (Away),13
+Damsgaard,MID,Brentford,5.2,0.3,1.8,a,3,0,0,0,0,0,1,1.9,0.32,2.22,6.03,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,3,0,1,1666,1213,Arsenal (Away),13
+Jensen,MID,Brentford,5.4,0.1,1.5,a,0,0,0,0,0,0,2,0.91,0.18,1.09,4.89,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,135,220,Arsenal (Away),13
+Janelt,MID,Brentford,5.0,1.5,4.0,a,12,0,0,0,0,3,0,0.83,0.55,1.38,15.73,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,3,0,1,3009,8553,Arsenal (Away),13
+Milambo,MID,Brentford,5.0,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,7,9,Arsenal (Away),13
+Carvalho,MID,Brentford,5.0,0.0,1.5,a,0,0,0,0,0,2,0,0.07,1.18,1.25,0.39,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,70,90,Arsenal (Away),13
+Yarmoliuk,MID,Brentford,4.7,0.4,1.0,a,0,0,0,0,0,1,1,0.86,0.19,1.05,7.98,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,89,2780,Arsenal (Away),13
+Dasilva,MID,Brentford,4.8,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,34,21,Arsenal (Away),13
+Anthony,MID,Brentford,5.9,0.2,3.5,a,19,0,0,0,0,1,4,1.18,1.86,3.04,10.2,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,5,0,1,1250,2898,Arsenal (Away),13
+Thiago,FWD,Brentford,7.7,5.9,-0.5,s,0,0,0,0,0,2,3,1.26,4.12,5.38,12.87,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,380,30353,Arsenal (Away),13
+Furo,FWD,Brentford,4.4,0.5,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,67,1717,Arsenal (Away),13
+Wilson,FWD,Brentford,5.3,0.3,3.8,i,0,0,0,0,0,2,0,0.29,0.81,1.1,2.5,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,1621,3278,Arsenal (Away),13
+M.Sangaré,MID,Brentford,5.3,5.0,1.5,a,5,0,0,0,0,0,2,0.81,0.54,1.35,12.47,0,0,0,0,0,0,1,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,3,0,1,666,26686,Arsenal (Away),13
+Diouf,DEF,Brentford,4.4,0.1,0.8,a,0,0,0,0,0,0,0,0.12,0.11,0.23,4.09,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,155,373,Arsenal (Away),13
+Nunes,MID,Brentford,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,115,174,Arsenal (Away),13
+Fredrick,DEF,Brentford,4.0,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,85,117,Arsenal (Away),13
+Balcombe,GKP,Brentford,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Arsenal,0.0,0.0,0.0,0.0,0,0,0,169,405,Arsenal (Away),13
+Verbruggen,GKP,Brighton,4.8,25.6,2.8,a,13,0,0,0,0,0,0,0.22,0.0,0.22,16.5,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,3,0,1,26423,39319,Bournemouth (Home),13
+Steele,GKP,Brighton,3.9,3.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,2965,7123,Bournemouth (Home),13
+F.Kadıoğlu,DEF,Brighton,4.3,1.2,0.8,a,5,0,0,0,0,0,0,0.18,0.15,0.33,11.22,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,4,0,1,762,4451,Bournemouth (Home),13
+Boscagli,DEF,Brighton,4.5,0.6,3.0,s,0,0,0,0,0,0,1,1.35,0.14,1.49,13.71,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,352,10384,Bournemouth (Home),13
+De Cuyper,DEF,Brighton,5.6,51.4,2.5,a,13,0,0,0,0,2,4,2.39,2.62,5.01,15.41,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,5,0,1,83048,50799,Bournemouth (Home),13
+Dunk,DEF,Brighton,4.5,1.4,1.5,i,0,0,0,0,0,1,0,0.21,0.05,0.26,13.27,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,751,18307,Bournemouth (Home),13
+Coppola,DEF,Brighton,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,66,54,Bournemouth (Home),13
+Igor,DEF,Brighton,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,0,27,Bournemouth (Home),13
+Costinha,DEF,Brighton,4.5,0.0,1.2,a,5,0,0,0,0,0,0,0.67,0.65,1.32,5.36,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,4,0,1,231,244,Bournemouth (Home),13
+Svoboda,DEF,Brighton,5.0,0.1,0.5,a,0,0,0,0,0,0,0,0.03,0.01,0.04,1.14,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,304,152,Bournemouth (Home),13
+Mitoma,MID,Brighton,5.9,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,43,52,Bournemouth (Home),13
+Minteh,MID,Brighton,5.8,0.0,0.8,a,0,0,0,0,0,0,0,0.03,0.06,0.09,1.75,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,373,221,Bournemouth (Home),13
+Hinshelwood,MID,Brighton,5.9,0.5,0.8,a,11,0,0,0,0,3,0,0.07,2.52,2.59,3.02,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,5,0,1,307,3581,Bournemouth (Home),13
+Groß,MID,Brighton,6.4,49.0,4.2,a,13,0,0,0,0,4,6,2.81,3.53,6.34,16.33,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,4,0,1,50838,158825,Bournemouth (Home),13
+Georginio,FWD,Brighton,5.2,0.4,1.2,a,0,0,0,0,0,0,2,1.01,1.09,2.1,3.38,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,722,1547,Bournemouth (Home),13
+O'Riley,MID,Brighton,5.4,0.1,0.0,i,0,0,0,0,0,0,0,0.01,0.28,0.29,0.18,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,11,389,Bournemouth (Home),13
+Gomez,MID,Brighton,5.1,4.4,3.8,a,13,0,0,0,0,2,3,1.43,2.53,3.96,14.76,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,2,0,1,8989,32934,Bournemouth (Home),13
+Buonanotte,MID,Brighton,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,0,4,Bournemouth (Home),13
+Ayari,MID,Brighton,5.5,2.2,2.0,a,0,0,0,0,0,3,1,0.6,2.73,3.33,11.69,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,4207,26354,Bournemouth (Home),13
+Wieffer,DEF,Brighton,4.8,0.1,0.2,d,0,0,0,0,0,0,0,0.22,0.23,0.45,4.12,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,51,313,Bournemouth (Home),13
+Howell,MID,Brighton,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,0,35,Bournemouth (Home),13
+Watson,MID,Brighton,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,0,2,Bournemouth (Home),13
+Oriola,MID,Brighton,4.3,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,187,487,Bournemouth (Home),13
+Yohanna,MID,Brighton,4.7,0.0,0.0,i,0,0,0,0,0,0,0,0.03,0.0,0.03,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,12,49,Bournemouth (Home),13
+Tzimas,FWD,Brighton,5.4,0.0,0.0,d,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,12,20,Bournemouth (Home),13
+Kostoulas,FWD,Brighton,5.6,6.6,1.0,a,13,0,0,0,0,3,4,0.24,3.28,3.52,12.82,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,6,0,1,3675,144416,Bournemouth (Home),13
+Ferguson,FWD,Brighton,4.9,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,40,62,Bournemouth (Home),13
+Struijk,DEF,Brighton,4.9,0.1,0.2,a,5,0,0,0,0,0,0,0.1,0.31,0.41,2.35,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,5,0,1,255,186,Bournemouth (Home),13
+Vuskovic,DEF,Brighton,5.4,10.9,3.5,a,13,0,0,0,0,1,2,0.24,1.32,1.56,16.19,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,5,0,1,23842,151470,Bournemouth (Home),13
+David,FWD,Brighton,5.9,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.42,0.42,0.14,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,585,839,Bournemouth (Home),13
+Osman,MID,Brighton,4.9,0.0,0.5,a,0,0,0,0,0,0,0,0.12,0.05,0.17,1.2,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,54,77,Bournemouth (Home),13
+Yalcouyé,MID,Brighton,4.3,1.9,0.2,i,0,0,0,0,0,2,0,0.62,1.46,2.08,7.67,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,151,31227,Bournemouth (Home),13
+Hadjam,DEF,Brighton,4.5,0.0,0.0,a,0,0,0,0,0,1,0,0.0,0.15,0.15,0.53,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,56,183,Bournemouth (Home),13
+Cozier-Duberry,MID,Brighton,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,0,0,Bournemouth (Home),13
+Andrés,MID,Brighton,5.5,0.1,1.0,a,5,0,0,0,0,1,1,0.38,0.54,0.92,7.34,0,0,0,0,0,0,1,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,3,0,1,135,365,Bournemouth (Home),13
+Azeez,MID,Brighton,5.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,37,15,Bournemouth (Home),13
+Ibrahim,MID,Brighton,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Bournemouth,0.0,0.0,0.0,0.0,0,0,0,117,115,Bournemouth (Home),13
+Martinez,GKP,Chelsea,4.9,3.1,1.0,a,45,0,0,0,0,0,0,0.04,0.0,0.04,13.57,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,5,0,1,8676,5264,Crystal Palace (Away),13
+Rogers,MID,Chelsea,8.2,52.5,3.2,a,47,0,0,0,0,5,2,1.82,3.39,5.21,19.23,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,15,3,4,52288,267700,Crystal Palace (Away),13
+Henderson,MID,Chelsea,4.9,1.1,1.5,a,45,0,0,0,0,2,1,0.65,0.48,1.13,11.91,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,9,0,1,932,12140,Crystal Palace (Away),13
+Welbeck,FWD,Chelsea,5.8,0.7,0.8,a,0,0,0,0,0,0,0,0.14,0.21,0.35,3.43,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,1097,2681,Crystal Palace (Away),13
+Sánchez,GKP,Chelsea,4.9,0.5,0.0,u,0,0,0,0,0,0,0,0.01,0.0,0.01,1.33,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,0,572,Crystal Palace (Away),13
+Jörgensen,GKP,Chelsea,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,0,10,Crystal Palace (Away),13
+James,DEF,Chelsea,5.2,3.0,0.0,i,0,0,0,0,0,0,0,0.26,0.33,0.59,4.9,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,43,4548,Crystal Palace (Away),13
+Chalobah,DEF,Chelsea,5.5,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,0,27,Crystal Palace (Away),13
+Gusto,DEF,Chelsea,4.8,0.7,0.8,a,45,0,0,0,0,0,0,0.36,0.18,0.54,4.82,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,3,0,1,433,1732,Crystal Palace (Away),13
+Fofana,DEF,Chelsea,5.0,0.3,0.5,a,0,0,0,0,0,0,1,0.13,0.19,0.32,13.16,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,1864,4664,Crystal Palace (Away),13
+B.Badiashile,DEF,Chelsea,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,0,4,Crystal Palace (Away),13
+Hato,DEF,Chelsea,4.4,0.4,0.0,i,0,0,0,0,0,0,3,0.23,0.01,0.24,5.77,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,27,2738,Crystal Palace (Away),13
+Colwill,DEF,Chelsea,4.8,0.8,0.5,a,45,0,0,0,0,0,0,0.34,0.2,0.54,15.51,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,10,0,1,2070,5452,Crystal Palace (Away),13
+M.Sarr,DEF,Chelsea,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,0,21,Crystal Palace (Away),13
+Acheampong,DEF,Chelsea,4.5,0.5,0.5,a,0,0,0,0,0,0,0,0.08,0.1,0.18,12.27,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,4752,3791,Crystal Palace (Away),13
+Palestra,DEF,Chelsea,5.2,0.5,0.8,a,0,0,0,0,0,0,0,0.15,0.0,0.15,3.19,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,524,2165,Crystal Palace (Away),13
+Palmer,MID,Chelsea,9.7,23.0,1.8,a,47,0,0,0,0,3,4,1.3,2.68,3.98,19.08,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,7,0,1,26689,283553,Crystal Palace (Away),13
+Neto,MID,Chelsea,6.6,4.2,3.8,a,46,0,0,0,0,3,3,1.57,1.92,3.49,14.13,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,15,3,4,21243,20922,Crystal Palace (Away),13
+Estêvão,MID,Chelsea,6.3,0.7,0.8,a,0,0,0,0,0,0,0,0.75,0.41,1.16,5.39,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,1045,4427,Crystal Palace (Away),13
+Gittens,MID,Chelsea,5.8,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,11,42,Crystal Palace (Away),13
+Caicedo,MID,Chelsea,5.3,1.0,2.2,a,45,0,0,0,0,0,0,0.34,0.05,0.39,7.81,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,10,0,1,1599,1906,Crystal Palace (Away),13
+Lavia,MID,Chelsea,5.0,0.2,2.0,a,45,0,0,0,0,1,1,0.21,0.96,1.17,13.12,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,9,0,1,564,926,Crystal Palace (Away),13
+D.Essugo,MID,Chelsea,4.5,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,0,105,Crystal Palace (Away),13
+Quenda,MID,Chelsea,5.2,0.0,0.8,a,0,0,0,0,0,0,0,0.03,0.13,0.16,2.23,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,52,67,Crystal Palace (Away),13
+João Pedro,FWD,Chelsea,7.5,24.7,0.0,i,0,0,0,0,0,5,3,0.31,3.05,3.36,7.92,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,1251,150811,Crystal Palace (Away),13
+Marc Guiu,FWD,Chelsea,5.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,0,157,Crystal Palace (Away),13
+Mheuka,FWD,Chelsea,4.5,0.4,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,595,1228,Crystal Palace (Away),13
+Emegha,FWD,Chelsea,4.9,1.0,5.5,a,45,0,0,0,0,3,0,0.0,1.07,1.07,3.68,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,6,0,1,96937,2543,Crystal Palace (Away),13
+Lacroix,DEF,Chelsea,5.8,3.9,0.0,i,0,0,0,0,0,0,1,0.22,0.4,0.62,10.48,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,55,13351,Crystal Palace (Away),13
+Penders,GKP,Chelsea,4.4,0.3,0.5,a,0,0,0,0,0,0,0,0.0,0.0,0.0,4.48,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,473,3927,Crystal Palace (Away),13
+Anselmino,DEF,Chelsea,4.5,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,31,45,Crystal Palace (Away),13
+Barco,MID,Chelsea,5.3,0.1,0.0,a,0,0,0,0,0,0,0,0.11,0.58,0.69,2.89,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,31,139,Crystal Palace (Away),13
+Chavarria,DEF,Chelsea,4.9,0.2,1.2,a,47,0,0,0,0,0,1,0.46,0.04,0.5,11.95,0,0,0,0,0,0,1,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,8,0,1,1940,903,Crystal Palace (Away),13
+Nicoll-Jazuli,MID,Chelsea,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.43,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,44,70,Crystal Palace (Away),13
+Sharman-Lowe,GKP,Chelsea,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,125,371,Crystal Palace (Away),13
+Subuloye,DEF,Chelsea,4.0,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Crystal Palace,0.0,0.0,0.0,0.0,0,0,0,71,52,Crystal Palace (Away),13
+Pinnock,DEF,Coventry City,4.5,0.1,3.2,a,90,0,0,0,0,0,0,0.23,0.35,0.58,18.71,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,25,0,6,1635,1446,Ipswich Town (Away),13
+Onyeka,MID,Coventry City,4.8,0.1,1.0,a,13,0,0,0,0,0,0,0.24,0.14,0.38,8.61,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,4,0,1,113,155,Ipswich Town (Away),13
+Rushworth,GKP,Coventry City,4.5,0.8,3.0,a,90,0,0,2,0,0,1,0.03,0.0,0.03,20.77,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,27,0,6,1765,3392,Ipswich Town (Away),13
+Dovin,GKP,Coventry City,4.0,0.7,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,0,1634,Ipswich Town (Away),13
+Wilson,GKP,Coventry City,4.4,0.3,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,91,342,Ipswich Town (Away),13
+Thomas,DEF,Coventry City,4.0,6.6,3.0,a,90,0,0,0,0,0,0,0.8,0.6,1.4,16.79,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,29,0,8,8313,18490,Ipswich Town (Away),13
+Kitching,DEF,Coventry City,4.0,0.2,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,0,388,Ipswich Town (Away),13
+van Ewijk,DEF,Coventry City,3.9,6.4,2.8,a,90,0,0,0,0,0,1,0.61,0.01,0.62,19.67,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,28,0,8,3621,20190,Ipswich Town (Away),13
+Dasilva,DEF,Coventry City,4.0,1.3,0.2,a,0,0,0,0,0,1,1,0.77,0.53,1.3,17.95,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,839,6416,Ipswich Town (Away),13
+Kesler-Hayden,DEF,Coventry City,3.9,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.07,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,123,243,Ipswich Town (Away),13
+Bidwell,DEF,Coventry City,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,169,225,Ipswich Town (Away),13
+Latibeaudiere,DEF,Coventry City,3.9,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.02,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,57,179,Ipswich Town (Away),13
+Woolfenden,DEF,Coventry City,3.9,0.1,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,48,273,Ipswich Town (Away),13
+Brau,DEF,Coventry City,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,0,32,Ipswich Town (Away),13
+Amenda,DEF,Coventry City,3.9,0.4,0.0,i,0,0,0,0,0,0,0,0.39,0.02,0.41,7.53,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,28,964,Ipswich Town (Away),13
+Rudoni,MID,Coventry City,5.0,2.6,6.0,a,90,0,1,0,0,3,3,2.16,2.45,4.61,15.04,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,40,2,10,63007,10443,Ipswich Town (Away),13
+Grimes,MID,Coventry City,4.7,0.1,1.5,a,84,0,0,0,0,0,0,0.45,0.17,0.62,15.59,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,19,0,3,384,495,Ipswich Town (Away),13
+Sakamoto,MID,Coventry City,4.8,0.1,3.5,a,90,0,0,0,0,2,0,0.33,0.78,1.11,9.8,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,12,0,3,2448,897,Ipswich Town (Away),13
+Mason-Clark,MID,Coventry City,5.2,0.1,0.2,a,13,0,0,0,0,0,0,0.43,0.55,0.98,5.02,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,8,0,1,42,130,Ipswich Town (Away),13
+Eccles,MID,Coventry City,4.8,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,5,24,Ipswich Town (Away),13
+Torp,MID,Coventry City,5.3,0.1,2.5,a,76,0,0,0,0,0,1,0.61,0.36,0.97,7.36,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,30,0,3,188,178,Ipswich Town (Away),13
+Shepherd,MID,Coventry City,4.3,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,262,778,Ipswich Town (Away),13
+Tchaouna,MID,Coventry City,5.2,0.1,0.2,a,0,0,0,0,0,0,0,0.18,0.39,0.57,3.28,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,19,120,Ipswich Town (Away),13
+Borges Rodrigues,MID,Coventry City,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,0,141,Ipswich Town (Away),13
+Andrews,MID,Coventry City,4.5,0.2,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,0,464,Ipswich Town (Away),13
+Wright,FWD,Coventry City,5.3,0.1,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,15,127,Ipswich Town (Away),13
+Thomas-Asante,FWD,Coventry City,5.0,0.8,4.8,a,90,2,0,0,0,2,3,0.09,2.75,2.83,11.05,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,57,3,13,2054,7292,Ipswich Town (Away),13
+Simms,FWD,Coventry City,4.8,0.5,0.2,a,0,0,0,0,0,1,0,0.01,0.4,0.41,4.28,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,734,2707,Ipswich Town (Away),13
+Markelo,FWD,Coventry City,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,0,3,Ipswich Town (Away),13
+Bassette,FWD,Coventry City,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,0,31,Ipswich Town (Away),13
+Awoniyi,FWD,Coventry City,5.4,0.3,1.8,i,0,0,0,0,0,2,0,0.05,2.9,2.95,8.14,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,27,2598,Ipswich Town (Away),13
+Yirenkyi,MID,Coventry City,4.7,0.1,0.2,d,0,0,0,0,0,0,0,0.2,0.15,0.35,10.18,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,17,681,Ipswich Town (Away),13
+Hamer,MID,Coventry City,5.2,0.1,1.2,a,5,0,0,0,0,0,0,0.45,0.1,0.55,3.82,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,3,0,1,84,95,Ipswich Town (Away),13
+Cherif,FWD,Coventry City,5.0,0.3,1.2,a,1,0,0,0,0,1,1,0.02,0.57,0.59,6.43,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,3,0,1,1317,2886,Ipswich Town (Away),13
+Bentley,GKP,Coventry City,3.9,0.8,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,0,0,0,4565,2485,Ipswich Town (Away),13
+Gboho,MID,Coventry City,5.5,0.0,3.5,a,76,0,0,0,0,1,0,0.23,0.52,0.75,6.53,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,8,0,3,567,195,Ipswich Town (Away),13
+Mfuni,DEF,Coventry City,4.0,0.2,4.0,a,90,0,0,0,0,1,0,0.41,0.61,1.02,10.32,1,0,0,0,0,0,1,True,2.0,0.0,Ipswich Town,0.0,0.0,0.0,0.0,38,1,9,1120,576,Ipswich Town (Away),13
+Guessand,MID,Crystal Palace,5.3,0.0,1.2,a,0,0,0,0,0,0,0,0.27,0.14,0.41,2.39,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,61,64,Chelsea (Home),13
+Disasi,DEF,Crystal Palace,4.4,0.1,1.2,n,0,0,0,0,0,0,0,0.15,0.6,0.75,14.14,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,92,687,Chelsea (Home),13
+Henderson,GKP,Crystal Palace,4.9,1.0,2.5,a,46,0,0,4,0,0,0,0.0,0.0,0.0,16.39,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,15,3,5,1722,2559,Chelsea (Home),13
+Benitez,GKP,Crystal Palace,4.5,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,9.28,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,216,452,Chelsea (Home),13
+Richards,DEF,Crystal Palace,4.9,0.5,2.2,a,46,0,0,0,0,0,0,0.13,0.26,0.39,25.67,0,0,0,0,1,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,2,0,2,1186,2210,Chelsea (Home),13
+Canvot,DEF,Crystal Palace,4.7,0.2,0.5,a,45,0,0,0,0,0,0,0.17,0.05,0.22,18.75,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,5,0,1,162,481,Chelsea (Home),13
+Mitchell,DEF,Crystal Palace,4.3,4.0,1.0,a,46,0,0,0,0,2,0,1.07,0.79,1.86,24.55,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,5,0,1,1989,34940,Chelsea (Home),13
+Sosa,DEF,Crystal Palace,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,0,6,Chelsea (Home),13
+Chadi Riad,DEF,Crystal Palace,4.3,0.0,0.0,i,0,0,0,0,0,0,0,0.01,0.0,0.01,0.98,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,84,21,Chelsea (Home),13
+Mingueza,DEF,Crystal Palace,4.2,0.0,0.5,a,0,0,0,0,0,0,0,0.13,0.0,0.13,5.38,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,267,152,Chelsea (Home),13
+Sarr,MID,Crystal Palace,6.2,0.5,0.0,i,0,0,0,0,0,0,0,0.01,0.0,0.01,0.18,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,24,893,Chelsea (Home),13
+Wharton,MID,Crystal Palace,5.3,0.6,3.2,a,45,0,0,0,0,1,1,1.52,0.47,1.99,24.54,0,0,0,0,1,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,-3,0,0,1598,1455,Chelsea (Home),13
+Yeremy,MID,Crystal Palace,5.5,0.3,3.5,a,45,0,0,0,0,2,3,1.79,2.11,3.9,17.69,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,10,0,1,2066,1800,Chelsea (Home),13
+Hughes,MID,Crystal Palace,4.2,5.1,0.0,a,0,0,0,0,0,0,0,0.04,0.0,0.04,2.64,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,7292,23540,Chelsea (Home),13
+Lerma,MID,Crystal Palace,4.8,0.1,1.5,a,47,0,0,0,0,1,0,0.06,1.02,1.08,10.21,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,6,0,1,91,429,Chelsea (Home),13
+Kamada,MID,Crystal Palace,5.0,0.5,1.8,a,45,0,0,0,0,1,3,0.91,1.39,2.3,23.34,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,4,0,1,936,6487,Chelsea (Home),13
+Devenny,MID,Crystal Palace,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,0,7,Chelsea (Home),13
+Esse,MID,Crystal Palace,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,0,16,Chelsea (Home),13
+M.França,MID,Crystal Palace,4.9,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,0,13,Chelsea (Home),13
+Doucouré,MID,Crystal Palace,4.7,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,82,128,Chelsea (Home),13
+J.Rak-Sakyi,MID,Crystal Palace,4.9,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,0,2,Chelsea (Home),13
+Cardines,DEF,Crystal Palace,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,0,0,Chelsea (Home),13
+Drakes-Thomas,MID,Crystal Palace,4.3,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,236,181,Chelsea (Home),13
+Strand Larsen,FWD,Crystal Palace,5.9,0.5,4.5,a,0,0,0,0,0,3,2,0.57,2.47,3.04,14.96,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,4995,3583,Chelsea (Home),13
+Mateta,FWD,Crystal Palace,6.3,1.1,0.2,a,45,0,0,0,0,0,0,0.04,2.02,2.06,3.32,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,1,0,1,1472,1018,Chelsea (Home),13
+Nketiah,FWD,Crystal Palace,5.3,0.4,1.8,a,0,0,0,0,0,1,1,0.63,2.15,2.78,9.2,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,321,1550,Chelsea (Home),13
+Uche,FWD,Crystal Palace,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,0,0,Chelsea (Home),13
+McNeil,MID,Crystal Palace,5.2,0.1,1.0,a,45,0,0,0,0,0,0,0.39,0.71,1.1,10.14,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,-3,0,1,144,261,Chelsea (Home),13
+Matthews,GKP,Crystal Palace,4.0,1.5,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,920,1979,Chelsea (Home),13
+Tomiyasu,DEF,Crystal Palace,4.3,0.2,0.0,d,0,0,0,0,0,0,0,0.03,0.0,0.03,3.98,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,46,310,Chelsea (Home),13
+Khalaili,DEF,Crystal Palace,5.0,0.2,0.8,a,45,0,0,0,0,1,0,1.02,1.28,2.3,18.79,0,0,0,0,0,0,1,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,4,0,1,293,1946,Chelsea (Home),13
+Gozo,MID,Crystal Palace,4.8,0.0,0.2,a,0,0,0,0,0,0,0,0.03,0.44,0.47,0.68,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,33,27,Chelsea (Home),13
+Ahanor,DEF,Crystal Palace,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.01,0.0,0.01,3.17,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,66,55,Chelsea (Home),13
+Chilwell,DEF,Crystal Palace,4.3,0.3,0.0,a,0,0,0,0,0,1,0,0.01,0.27,0.28,1.12,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,158,681,Chelsea (Home),13
+Timber,MID,Crystal Palace,5.0,0.0,1.8,a,0,0,0,0,0,0,2,0.39,0.49,0.88,13.24,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,141,237,Chelsea (Home),13
+Osorio,MID,Crystal Palace,5.4,0.0,2.2,a,0,0,0,0,0,0,2,0.31,0.27,0.58,1.98,0,0,0,0,0,0,0,False,0.0,0.0,Chelsea,0.0,0.0,0.0,0.0,0,0,0,47,32,Chelsea (Home),13
+Nørgaard,MID,Everton,4.8,0.0,0.2,i,0,0,0,0,0,0,0,0.0,0.0,0.0,1.1,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,65,175,Aston Villa (Home),13
+Johnson,MID,Everton,5.8,0.1,0.8,a,0,0,0,0,0,0,0,0.39,1.16,1.55,8.85,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,98,259,Aston Villa (Home),13
+Pickford,GKP,Everton,5.5,8.2,1.8,a,11,0,0,0,0,0,0,0.04,0.0,0.04,18.59,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,3,0,1,6623,17374,Aston Villa (Home),13
+Travers,GKP,Everton,5.0,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,89,172,Aston Villa (Home),13
+King,GKP,Everton,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,60,75,Aston Villa (Home),13
+Tarkowski,DEF,Everton,6.1,12.8,-0.5,s,0,0,0,0,0,1,1,0.11,0.18,0.29,15.05,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,325,256686,Aston Villa (Home),13
+Branthwaite,DEF,Everton,5.5,2.2,2.5,a,10,0,0,0,0,0,0,0.23,0.56,0.79,15.97,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,3,0,1,8478,4611,Aston Villa (Home),13
+Keane,DEF,Everton,4.7,0.6,1.0,a,0,0,0,0,0,0,0,0.01,0.01,0.02,4.59,0,0,0,0,0,0,0,False,0.0,0.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,428,953,Aston Villa (Home),13
+O'Brien,DEF,Everton,4.8,0.3,3.5,a,10,1,0,0,0,1,0,0.09,0.54,0.63,8.39,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,29,0,7,670,458,Aston Villa (Home),13
+Mykolenko,DEF,Everton,4.6,2.4,3.2,a,10,0,0,0,0,0,1,0.66,0.2,0.86,17.21,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,5,0,1,6100,11068,Aston Villa (Home),13
+Patterson,DEF,Everton,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,0,13,Aston Villa (Home),13
+Aznou,DEF,Everton,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,0,119,Aston Villa (Home),13
+Dewsbury-Hall,MID,Everton,6.7,6.8,4.5,a,13,0,0,0,0,3,2,1.42,2.08,3.5,17.31,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,3,0,1,32374,33534,Aston Villa (Home),13
+Grealish,MID,Everton,6.5,0.3,0.8,a,7,0,0,0,0,0,0,1.22,0.11,1.33,7.29,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,5,0,1,902,990,Aston Villa (Home),13
+Garner,MID,Everton,6.0,0.2,2.2,a,16,0,0,0,0,0,0,0.86,0.59,1.45,14.35,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,3,0,1,637,1429,Aston Villa (Home),13
+George,MID,Everton,5.5,0.4,1.0,a,0,0,0,0,0,1,1,1.19,0.57,1.76,10.38,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,152,3034,Aston Villa (Home),13
+Alcaraz,MID,Everton,4.8,0.1,0.5,a,0,0,0,0,0,0,0,0.02,0.2,0.22,0.26,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,47,143,Aston Villa (Home),13
+Armstrong,MID,Everton,5.0,0.3,1.2,a,0,0,0,0,0,0,1,0.78,0.9,1.68,16.4,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,153,1497,Aston Villa (Home),13
+Dibling,MID,Everton,5.3,0.0,1.0,a,0,0,0,0,0,0,0,0.6,0.21,0.81,2.71,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,92,56,Aston Villa (Home),13
+Röhl,MID,Everton,4.9,0.0,1.5,a,7,0,0,0,0,0,0,0.35,0.08,0.43,12.02,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,3,0,1,43,119,Aston Villa (Home),13
+Hackney,MID,Everton,5.3,0.1,1.8,a,7,0,0,0,0,0,1,0.25,0.14,0.39,6.82,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,3,0,1,98,229,Aston Villa (Home),13
+Beto,FWD,Everton,5.4,0.4,0.0,u,0,0,0,0,0,0,0,0.0,0.09,0.09,1.92,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,0,466,Aston Villa (Home),13
+Barry,FWD,Everton,5.7,10.5,6.0,a,18,0,1,0,0,6,2,0.5,7.85,8.35,15.16,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,15,0,4,41919,82957,Aston Villa (Home),13
+Maitland-Niles,DEF,Everton,4.4,1.0,0.2,a,7,0,0,0,0,1,1,0.74,0.06,0.8,4.27,0,0,0,0,0,0,1,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,3,0,1,111,6707,Aston Villa (Home),13
+Graham,MID,Everton,4.4,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,1.0,Aston Villa,0.0,0.0,0.0,0.0,0,0,0,72,197,Aston Villa (Home),13
+Leno,GKP,Fulham,4.5,4.1,1.8,a,0,0,0,0,0,0,0,0.0,0.0,0.0,17.62,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,2179,11008,Spurs (Home),13
+Lecomte,GKP,Fulham,4.0,0.9,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,78,3569,Spurs (Home),13
+McNally,GKP,Fulham,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,0,171,Spurs (Home),13
+Andersen,DEF,Fulham,5.0,0.1,0.0,i,0,0,0,0,0,0,0,0.1,0.0,0.1,4.35,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,24,1454,Spurs (Home),13
+Robinson,DEF,Fulham,4.4,1.1,1.0,a,0,0,0,0,0,0,0,0.63,0.41,1.04,13.32,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,672,5670,Spurs (Home),13
+J.Cuenca,DEF,Fulham,4.4,0.0,0.0,a,0,0,0,0,0,0,0,0.03,0.0,0.03,2.24,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,19,58,Spurs (Home),13
+Tete,DEF,Fulham,4.4,0.2,2.0,a,0,0,0,0,0,0,0,0.24,0.0,0.24,6.19,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,115,208,Spurs (Home),13
+Bassey,DEF,Fulham,4.5,1.2,1.5,a,0,0,0,0,0,0,1,0.16,0.47,0.63,17.62,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,2425,4842,Spurs (Home),13
+Castagne,DEF,Fulham,4.5,1.1,2.0,a,0,0,0,0,0,0,2,0.97,0.81,1.78,10.01,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,893,7443,Spurs (Home),13
+Iwobi,MID,Fulham,5.4,1.2,1.2,a,0,0,0,0,0,1,1,2.99,1.35,4.34,15.77,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,1066,13076,Spurs (Home),13
+Smith Rowe,MID,Fulham,5.2,0.2,0.0,i,0,0,0,0,0,0,0,0.02,0.06,0.08,1.12,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,7,622,Spurs (Home),13
+Kevin,MID,Fulham,5.1,0.0,0.0,a,0,0,0,0,0,0,0,0.12,0.22,0.34,1.75,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,38,97,Spurs (Home),13
+Bobb,MID,Fulham,5.5,0.4,2.2,i,0,0,0,0,0,1,1,1.76,2.13,3.89,11.46,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,271,12016,Spurs (Home),13
+Berge,MID,Fulham,4.8,0.2,2.5,a,0,0,0,0,0,0,1,0.59,0.49,1.08,15.48,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,560,905,Spurs (Home),13
+Cairney,MID,Fulham,4.9,0.0,0.5,a,0,0,0,0,0,0,0,0.14,0.03,0.17,0.64,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,15,9,Spurs (Home),13
+King,MID,Fulham,5.3,2.3,2.8,a,0,0,0,0,0,2,2,1.38,2.22,3.6,15.33,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,2760,32075,Spurs (Home),13
+Sessegnon,DEF,Fulham,4.3,0.2,0.8,a,0,0,0,0,0,1,0,0.53,0.29,0.82,6.47,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,157,612,Spurs (Home),13
+Reed,MID,Fulham,4.3,0.9,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,480,3894,Spurs (Home),13
+Muniz,FWD,Fulham,5.3,0.4,5.2,a,0,0,0,0,0,3,0,0.06,1.8,1.86,5.83,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,4148,1160,Spurs (Home),13
+Kusi-Asare,FWD,Fulham,4.3,3.8,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,5863,17572,Spurs (Home),13
+Gonzalo,FWD,Fulham,5.7,2.5,1.0,a,0,0,0,0,0,1,0,0.77,4.05,4.82,13.4,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,456,19539,Spurs (Home),13
+Palacios,MID,Fulham,5.2,0.1,1.5,a,0,0,0,0,0,1,1,0.06,1.02,1.08,6.45,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,35,258,Spurs (Home),13
+Charles,MID,Fulham,4.9,0.1,1.5,a,0,0,0,0,0,0,0,0.86,0.69,1.55,14.54,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,44,548,Spurs (Home),13
+De Fougerolles,DEF,Fulham,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,0,77,Spurs (Home),13
+Zepa,MID,Fulham,4.4,0.3,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,42,1072,Spurs (Home),13
+Larsson,MID,Fulham,5.0,0.0,0.5,a,0,0,0,0,0,0,0,0.31,0.28,0.59,2.38,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,22,36,Spurs (Home),13
+Ángel,MID,Fulham,5.0,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.52,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,10,19,Spurs (Home),13
+Affengruber,DEF,Fulham,4.5,0.4,1.8,a,0,0,0,0,0,0,0,0.09,0.64,0.73,11.39,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,701,4677,Spurs (Home),13
+Kaiser,GKP,Fulham,4.0,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,,,Spurs,0.0,0.0,0.0,0.0,0,0,0,156,30,Spurs (Home),13
+Iroegbunam,MID,Hull City,5.0,0.1,0.8,i,0,0,0,0,0,1,1,0.16,0.52,0.68,6.25,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,21,1049,Nott'm Forest (Away),13
+Phillips,GKP,Hull City,3.9,1.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,1712,2219,Nott'm Forest (Away),13
+Butland,GKP,Hull City,4.4,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,146,93,Nott'm Forest (Away),13
+Cartwright,GKP,Hull City,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,9,Nott'm Forest (Away),13
+Lo-Tutala,GKP,Hull City,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,38,Nott'm Forest (Away),13
+Egan,DEF,Hull City,4.0,5.7,0.5,a,0,0,0,0,0,0,0,0.2,0.35,0.55,14.93,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,4432,33254,Nott'm Forest (Away),13
+Hughes,DEF,Hull City,3.9,0.1,0.0,d,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,99,365,Nott'm Forest (Away),13
+Ajayi,DEF,Hull City,4.2,11.8,4.0,a,45,0,0,0,1,1,0,0.05,0.93,0.98,16.64,0,0,0,0,0,0,1,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,8,0,1,26158,23422,Nott'm Forest (Away),13
+Coyle,DEF,Hull City,4.0,0.6,3.0,a,45,0,0,0,1,0,0,0.1,0.27,0.37,14.69,0,0,0,0,0,0,1,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,2,0,1,929,2746,Nott'm Forest (Away),13
+Drameh,DEF,Hull City,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.05,0.05,0.87,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,49,Nott'm Forest (Away),13
+Giles,DEF,Hull City,4.0,2.2,0.5,a,0,0,0,0,0,0,1,0.5,0.02,0.52,13.16,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,428,14427,Nott'm Forest (Away),13
+Jacob,DEF,Hull City,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,13,Nott'm Forest (Away),13
+McCarthy,DEF,Hull City,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,229,209,Nott'm Forest (Away),13
+McNair,DEF,Hull City,3.9,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.96,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,410,250,Nott'm Forest (Away),13
+Belloumi,MID,Hull City,5.2,8.8,2.8,a,45,0,0,0,1,3,4,1.5,2.6,4.1,14.09,0,0,0,0,0,0,1,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,2,0,1,28573,60008,Nott'm Forest (Away),13
+Millar,MID,Hull City,5.0,0.0,0.0,u,0,0,0,0,0,1,0,0.0,0.58,0.58,0.87,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,23,Nott'm Forest (Away),13
+Dowell,MID,Hull City,4.3,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,501,855,Nott'm Forest (Away),13
+Crooks,MID,Hull City,4.4,0.5,1.2,a,45,0,0,0,1,0,0,0.15,0.18,0.33,9.37,0,0,0,0,0,0,1,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,8,0,1,681,2427,Nott'm Forest (Away),13
+Slater,MID,Hull City,4.5,4.0,4.8,a,45,0,0,0,1,1,2,1.04,0.55,1.59,17.54,0,0,0,0,0,0,1,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,5,0,1,15461,17124,Nott'm Forest (Away),13
+Matazo,MID,Hull City,4.5,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,20,40,Nott'm Forest (Away),13
+Ömür,MID,Hull City,4.8,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,21,42,Nott'm Forest (Away),13
+Kamara,MID,Hull City,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,0,Nott'm Forest (Away),13
+Zambrano,MID,Hull City,4.4,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,73,194,Nott'm Forest (Away),13
+McBurnie,FWD,Hull City,5.6,3.5,8.2,a,45,1,0,0,1,6,4,0.39,4.26,4.65,17.51,0,0,0,0,0,0,1,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,18,1,6,134259,7212,Nott'm Forest (Away),13
+Akintola,MID,Hull City,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,24,Nott'm Forest (Away),13
+Gyabi,MID,Hull City,4.4,0.0,0.0,d,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,19,44,Nott'm Forest (Away),13
+Destan,FWD,Hull City,4.5,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,287,Nott'm Forest (Away),13
+Burstow,FWD,Hull City,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,0,47,Nott'm Forest (Away),13
+Gelhardt,MID,Hull City,5.0,0.0,0.2,i,0,0,0,0,0,1,0,0.08,1.24,1.32,2.92,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,5,296,Nott'm Forest (Away),13
+Targett,DEF,Hull City,3.9,1.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.07,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,86,2791,Nott'm Forest (Away),13
+Morita,MID,Hull City,4.9,0.0,0.0,i,0,0,0,0,0,0,0,0.01,0.0,0.01,1.7,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,9,43,Nott'm Forest (Away),13
+Tzolakis,GKP,Hull City,4.7,14.3,4.8,a,45,0,0,3,1,0,0,0.0,0.0,0.0,18.35,0,0,0,0,0,0,1,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,10,0,2,28773,18571,Nott'm Forest (Away),13
+Hjertø-Dahl,MID,Hull City,4.7,0.0,0.2,a,0,0,0,0,0,0,0,0.01,0.13,0.14,0.3,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,63,99,Nott'm Forest (Away),13
+Stroud,MID,Hull City,4.9,0.1,2.2,a,45,0,0,0,1,0,1,0.32,0.18,0.5,11.27,0,0,0,0,0,0,1,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,7,0,1,175,161,Nott'm Forest (Away),13
+Herrington,DEF,Hull City,3.9,0.5,0.5,a,45,0,0,0,1,0,0,0.06,0.02,0.08,6.85,0,0,0,0,0,0,1,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,1,0,1,564,1044,Nott'm Forest (Away),13
+Mendy,DEF,Hull City,4.1,4.4,2.8,a,45,0,1,0,1,1,1,0.01,0.7,0.71,11.85,0,0,0,0,1,0,1,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,6,0,3,7574,10114,Nott'm Forest (Away),13
+Gourna-Douath,MID,Hull City,4.9,0.0,1.8,a,0,0,0,0,0,0,1,0.28,0.14,0.42,4.77,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,46,32,Nott'm Forest (Away),13
+Cho,MID,Hull City,5.0,0.0,0.8,a,0,0,0,0,0,1,0,0.91,0.9,1.81,4.61,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,83,80,Nott'm Forest (Away),13
+Ansah,FWD,Hull City,4.9,0.0,0.2,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.61,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,208,57,Nott'm Forest (Away),13
+Vaz,FWD,Hull City,5.0,0.1,0.0,a,0,0,0,0,0,0,0,0.01,0.0,0.01,0.94,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,217,392,Nott'm Forest (Away),13
+Norton-Cuffy,DEF,Hull City,3.9,0.4,0.2,a,0,0,0,0,0,0,0,0.03,0.09,0.12,3.59,0,0,0,0,0,0,0,True,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,956,1360,Nott'm Forest (Away),13
+Thomas,MID,Hull City,5.5,0.0,2.2,a,45,0,0,0,1,1,1,0.85,0.73,1.58,6.01,0,0,0,0,0,0,1,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,14,0,1,736,224,Nott'm Forest (Away),13
+Mouzakitis,MID,Hull City,5.0,0.0,0.5,a,0,0,0,0,0,0,0,0.01,0.0,0.01,1.07,0,0,0,0,0,0,0,True,1.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,36,25,Nott'm Forest (Away),13
+Diop,DEF,Ipswich Town,3.8,9.0,1.2,a,90,0,0,0,2,0,0,0.18,0.12,0.3,26.42,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,9,0,3,8832,31948,Coventry City (Home),13
+Lukić,MID,Ipswich Town,4.9,0.1,2.2,a,85,0,0,0,1,0,1,0.5,0.02,0.52,15.53,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,13,0,2,257,166,Coventry City (Home),13
+Walton,GKP,Ipswich Town,4.4,0.5,2.8,a,90,0,0,6,2,0,0,0.03,0.0,0.03,19.68,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,21,0,3,3012,1821,Coventry City (Home),13
+Palmer,GKP,Ipswich Town,3.9,3.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,1407,7418,Coventry City (Home),13
+Button,GKP,Ipswich Town,3.9,0.5,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,392,1180,Coventry City (Home),13
+Kipré,DEF,Ipswich Town,3.8,0.7,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,1094,1716,Coventry City (Home),13
+O'Shea,DEF,Ipswich Town,4.0,2.5,2.5,a,90,0,0,0,2,1,0,0.35,0.4,0.75,26.42,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,10,0,3,1671,8993,Coventry City (Home),13
+Davis,DEF,Ipswich Town,4.0,5.9,2.5,a,90,0,0,0,2,3,2,0.75,1.81,2.56,26.42,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,1,0,1,15009,10395,Coventry City (Home),13
+Greaves,DEF,Ipswich Town,3.8,1.1,0.2,a,0,0,0,0,0,0,0,0.08,0.02,0.1,9.98,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,7186,3865,Coventry City (Home),13
+Johnson,DEF,Ipswich Town,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,0,98,Coventry City (Home),13
+Furlong,DEF,Ipswich Town,3.9,0.5,0.2,a,0,0,0,0,0,0,0,0.0,0.0,0.0,3.51,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,108,1119,Coventry City (Home),13
+Núñez,MID,Ipswich Town,4.7,0.1,0.0,a,0,0,0,0,0,0,0,0.05,0.03,0.08,3.48,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,91,199,Coventry City (Home),13
+Matusiwa,MID,Ipswich Town,4.9,0.0,0.2,a,4,0,0,0,1,0,1,0.0,0.0,0.0,2.29,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,3,0,1,10,17,Coventry City (Home),13
+Burns,MID,Ipswich Town,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,0,0,Coventry City (Home),13
+Taylor,MID,Ipswich Town,4.4,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,89,227,Coventry City (Home),13
+Clarke,MID,Ipswich Town,5.2,0.1,2.8,a,32,0,0,0,1,2,1,0.55,1.3,1.85,7.26,0,0,0,0,1,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,1,0,0,507,449,Coventry City (Home),13
+Ogbene,MID,Ipswich Town,4.9,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,0,11,Coventry City (Home),13
+Fatawu,MID,Ipswich Town,5.4,0.1,1.2,a,90,0,0,0,2,0,2,1.62,0.69,2.31,16.35,0,0,0,0,1,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,11,0,1,386,265,Coventry City (Home),13
+Emersonn,FWD,Ipswich Town,5.4,2.5,2.2,a,70,0,0,0,1,3,1,0.26,3.44,3.7,14.97,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,1,0,2,8378,10711,Coventry City (Home),13
+Hirst,FWD,Ipswich Town,5.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,0,85,Coventry City (Home),13
+Philogene,MID,Ipswich Town,5.4,0.1,0.8,a,57,0,0,0,1,0,0,0.13,0.25,0.37,7.43,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,10,0,1,60,66,Coventry City (Home),13
+Szmodics,MID,Ipswich Town,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,0,1,Coventry City (Home),13
+Akpom,FWD,Ipswich Town,5.0,0.7,0.5,a,5,0,0,0,1,1,0,0.0,1.3,1.3,6.87,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,3,0,1,188,3067,Coventry City (Home),13
+Walle Egeli,FWD,Ipswich Town,4.3,2.2,0.0,a,0,0,0,0,0,0,0,0.0,0.1,0.1,0.24,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,1566,11594,Coventry City (Home),13
+Al-Hamadi,FWD,Ipswich Town,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,0,43,Coventry City (Home),13
+McAteer,MID,Ipswich Town,4.3,0.8,0.0,a,0,0,0,0,0,0,0,0.0,0.05,0.05,0.21,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,504,3436,Coventry City (Home),13
+Mehmeti,MID,Ipswich Town,4.7,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,21,81,Coventry City (Home),13
+Van Oevelen,GKP,Ipswich Town,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,0,25,Coventry City (Home),13
+Maeda,MID,Ipswich Town,5.2,0.2,0.8,a,0,0,0,0,0,1,0,0.05,1.2,1.25,14.74,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,130,786,Coventry City (Home),13
+Scherpen,GKP,Ipswich Town,4.4,0.4,0.0,a,0,0,0,0,0,0,0,0.01,0.0,0.01,6.74,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,149,815,Coventry City (Home),13
+Florentino,MID,Ipswich Town,4.8,0.1,1.2,a,5,0,0,0,1,1,0,0.24,0.25,0.49,10.07,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,5,0,1,116,545,Coventry City (Home),13
+Enciso,MID,Ipswich Town,5.5,1.3,2.8,a,90,0,0,0,2,2,3,2.66,2.68,5.34,24.18,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,13,0,2,25814,5949,Coventry City (Home),13
+Ouattara,DEF,Ipswich Town,4.0,1.0,2.2,a,84,0,0,0,1,1,3,0.52,0.29,0.81,19.78,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,14,0,4,844,3099,Coventry City (Home),13
+Humphreys,MID,Ipswich Town,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,0,0,0,0,25,Coventry City (Home),13
+Palacios,MID,Ipswich Town,5.0,0.1,2.8,a,84,0,0,0,1,0,0,0.44,0.02,0.46,20.17,0,0,0,0,0,0,1,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,19,0,2,534,617,Coventry City (Home),13
+Flemming,FWD,Ipswich Town,5.5,0.1,1.0,a,19,0,0,0,1,2,0,0.04,1.92,1.96,7.41,0,0,0,0,0,0,0,False,2.0,0.0,Coventry City,0.0,0.0,0.0,0.0,2,0,1,623,1519,Coventry City (Home),13
+Wilson,MID,Leeds,6.1,1.1,1.8,a,0,0,0,0,0,0,1,0.35,0.39,0.74,6.68,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,797,3582,Man City (Home),13
+Perri,GKP,Leeds,4.5,0.2,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,0,309,Man City (Home),13
+Bijol,DEF,Leeds,4.9,0.5,0.0,a,0,0,0,0,0,0,0,0.0,0.13,0.13,4.4,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,318,2239,Man City (Home),13
+Rodon,DEF,Leeds,4.2,0.4,0.5,a,45,0,0,0,2,0,0,0.06,0.03,0.09,2.53,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,-2,0,0,324,833,Man City (Home),13
+Bogle,DEF,Leeds,4.9,11.3,4.0,s,0,0,0,0,0,2,1,1.03,2.41,3.44,9.19,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,6091,162843,Man City (Home),13
+Gudmundsson,DEF,Leeds,4.5,0.2,3.2,d,0,0,0,0,0,0,2,0.63,0.17,0.8,9.99,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,4680,760,Man City (Home),13
+Justin,DEF,Leeds,4.6,3.1,4.8,a,45,0,0,0,2,1,0,1.4,0.79,2.19,13.18,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,-5,0,0,21626,9473,Man City (Home),13
+Bornauw,DEF,Leeds,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,0,0,Man City (Home),13
+Muharemović,DEF,Leeds,5.2,9.9,5.0,a,45,0,0,0,2,0,2,0.26,0.72,0.98,14.71,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,5,0,0,76860,22381,Man City (Home),13
+Stach,MID,Leeds,6.0,1.5,0.8,a,0,0,0,0,0,1,0,0.67,1.5,2.17,10.72,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,527,7417,Man City (Home),13
+Okafor,MID,Leeds,5.8,2.4,6.0,a,45,0,0,0,2,4,0,0.71,1.36,2.07,6.52,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,2,0,1,24626,45145,Man City (Home),13
+Aaronson,MID,Leeds,5.2,0.3,2.0,a,0,0,0,0,0,1,0,0.06,0.15,0.21,6.59,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,167,951,Man City (Home),13
+Ampadu,MID,Leeds,5.3,0.7,4.2,a,45,0,0,0,2,0,3,0.8,0.55,1.35,14.71,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,3,0,1,3139,2593,Man City (Home),13
+Longstaff,MID,Leeds,4.8,0.2,5.8,a,45,0,0,0,2,2,1,0.58,1.08,1.66,3.19,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,3,0,1,10358,894,Man City (Home),13
+Gnonto,MID,Leeds,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,0,5,Man City (Home),13
+Harrison,MID,Leeds,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,0,0,Man City (Home),13
+James,MID,Leeds,4.9,0.1,0.2,a,0,0,0,0,0,0,0,0.04,0.35,0.39,2.3,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,61,170,Man City (Home),13
+Gruev,MID,Leeds,5.0,0.0,0.2,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.41,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,36,21,Man City (Home),13
+Tanaka,MID,Leeds,4.9,0.3,2.8,a,45,0,0,0,2,0,2,0.13,1.87,2.0,8.71,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,8,0,1,846,1953,Man City (Home),13
+Calvert-Lewin,FWD,Leeds,6.1,19.8,4.8,a,45,0,0,0,2,5,2,0.72,6.14,6.86,13.07,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,3,0,1,81424,84537,Man City (Home),13
+Nmecha,FWD,Leeds,5.2,0.3,0.8,a,0,0,0,0,0,0,1,0.24,0.78,1.02,5.06,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,478,1316,Man City (Home),13
+Piroe,FWD,Leeds,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,0,64,Man City (Home),13
+Mateo Joseph,FWD,Leeds,4.4,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,244,243,Man City (Home),13
+Trafford,GKP,Leeds,5.1,9.6,4.8,a,45,0,0,1,2,0,0,0.02,0.0,0.02,14.71,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,-1,0,0,55575,30681,Man City (Home),13
+Elvedi,DEF,Leeds,4.5,0.1,5.0,a,45,0,0,0,2,0,0,0.77,0.66,1.43,12.45,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,-2,0,0,3618,737,Man City (Home),13
+Lienou,DEF,Leeds,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,287,181,Man City (Home),13
+Cresswell,MID,Leeds,4.5,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,249,418,Man City (Home),13
+Cairns,GKP,Leeds,4.0,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,283,440,Man City (Home),13
+Zetterer,GKP,Leeds,4.0,0.7,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,354,1500,Man City (Home),13
+Bard,DEF,Leeds,4.5,0.0,0.8,a,45,0,0,0,2,0,0,0.0,0.0,0.0,1.79,0,0,0,0,0,0,1,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,-1,0,0,112,57,Man City (Home),13
+Bahoya,MID,Leeds,4.8,0.0,0.0,a,0,0,0,0,0,0,0,0.03,0.02,0.05,0.82,0,0,0,0,0,0,0,False,2.0,0.0,Man City,0.0,0.0,0.0,0.0,0,0,0,42,65,Man City (Home),13
+A.Becker,GKP,Liverpool,5.5,5.1,3.8,a,45,0,0,0,1,0,0,0.01,0.0,0.01,15.17,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,-1,0,1,41021,10717,Sunderland (Away),13
+Mamardashvili,GKP,Liverpool,4.8,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,91,233,Sunderland (Away),13
+Woodman,GKP,Liverpool,3.9,0.9,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,913,2325,Sunderland (Away),13
+Pecsi,GKP,Liverpool,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,0,26,Sunderland (Away),13
+Jaros,GKP,Liverpool,4.0,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,56,167,Sunderland (Away),13
+Davies,GKP,Liverpool,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,64,328,Sunderland (Away),13
+Virgil,DEF,Liverpool,6.4,16.0,3.8,a,45,0,0,0,1,0,0,0.49,0.71,1.2,15.17,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,7,0,1,143618,15177,Sunderland (Away),13
+Frimpong,DEF,Liverpool,5.1,1.1,0.2,a,0,0,0,0,0,0,0,0.53,0.06,0.59,5.54,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,1024,1007,Sunderland (Away),13
+Kerkez,DEF,Liverpool,5.2,1.8,2.8,a,0,0,0,0,0,0,0,0.47,0.19,0.66,14.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,6408,3192,Sunderland (Away),13
+Gomez,DEF,Liverpool,4.9,0.0,0.5,a,0,0,0,0,0,0,0,0.0,0.0,0.0,1.38,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,146,162,Sunderland (Away),13
+Bradley,DEF,Liverpool,4.9,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,15,27,Sunderland (Away),13
+Lucky,DEF,Liverpool,3.9,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,92,292,Sunderland (Away),13
+Jacquet,DEF,Liverpool,5.2,7.2,3.8,a,45,0,0,0,1,0,0,0.34,0.59,0.93,14.37,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,9,0,1,240836,9187,Sunderland (Away),13
+Leoni,DEF,Liverpool,3.9,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,38,112,Sunderland (Away),13
+Tsimikas,DEF,Liverpool,4.8,0.1,0.2,a,45,0,0,0,1,0,0,0.14,0.04,0.18,1.18,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,3,0,1,227,188,Sunderland (Away),13
+Ramsay,DEF,Liverpool,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,0,105,Sunderland (Away),13
+Wirtz,MID,Liverpool,7.7,25.9,10.8,a,45,1,0,0,1,3,7,2.64,2.71,5.35,12.69,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,34,3,9,974561,6581,Sunderland (Away),13
+Gakpo,MID,Liverpool,7.1,5.2,0.8,i,0,0,0,0,0,1,3,1.91,1.24,3.15,8.71,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,110,65118,Sunderland (Away),13
+Szoboszlai,MID,Liverpool,6.8,17.1,6.8,a,45,0,0,0,1,3,1,1.98,2.04,4.02,9.3,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,1,0,1,285928,7013,Sunderland (Away),13
+Ngumoha,MID,Liverpool,5.7,0.9,4.0,a,45,0,0,0,1,1,1,1.9,1.07,2.97,4.71,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,14,0,1,12460,6655,Sunderland (Away),13
+Chiesa,MID,Liverpool,5.3,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.19,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,56,85,Sunderland (Away),13
+Gravenberch,MID,Liverpool,5.8,0.8,0.0,i,0,0,0,0,0,0,1,0.17,0.17,0.34,3.76,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,16,2208,Sunderland (Away),13
+Mac Allister,MID,Liverpool,5.4,1.3,3.5,a,0,0,0,0,0,1,0,1.31,1.27,2.58,12.8,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,3701,6012,Sunderland (Away),13
+C.Jones,MID,Liverpool,5.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,0,6,Sunderland (Away),13
+Endo,MID,Liverpool,4.8,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,34,93,Sunderland (Away),13
+Nyoni,MID,Liverpool,4.8,0.1,0.5,a,45,0,0,0,1,0,0,0.36,0.28,0.64,6.05,0,0,0,0,1,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,8,0,0,283,548,Sunderland (Away),13
+Bajcetic,MID,Liverpool,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,0,1,Sunderland (Away),13
+Munoz,MID,Liverpool,6.4,0.6,3.0,a,45,0,1,0,1,3,2,0.56,1.7,2.26,9.63,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,18,1,5,1268,2806,Sunderland (Away),13
+McConnell,MID,Liverpool,4.3,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,193,655,Sunderland (Away),13
+Isak,FWD,Liverpool,9.5,30.6,4.0,a,45,0,0,0,1,7,1,0.54,7.56,8.1,12.13,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,-1,0,1,210160,47062,Sunderland (Away),13
+Ekitiké,FWD,Liverpool,7.4,0.1,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,112,170,Sunderland (Away),13
+Koumas,MID,Liverpool,5.0,0.1,0.8,a,0,0,0,0,0,0,0,0.04,0.43,0.47,2.99,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,71,507,Sunderland (Away),13
+Danns,FWD,Liverpool,4.5,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,250,944,Sunderland (Away),13
+Elliott,MID,Liverpool,5.4,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,0,17,Sunderland (Away),13
+Araujo,DEF,Liverpool,5.5,5.5,3.8,a,45,0,0,0,1,0,0,0.34,1.09,1.43,9.13,0,0,0,0,0,0,1,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,2,0,1,39992,18332,Sunderland (Away),13
+Barcola,MID,Liverpool,8.1,4.2,3.0,a,0,0,0,0,0,0,4,1.6,2.17,3.77,7.17,0,0,0,0,0,0,0,True,1.0,1.0,Sunderland,0.0,0.0,0.0,0.0,0,0,0,24157,51414,Sunderland (Away),13
+Enzo,MID,Man City,6.8,3.3,4.5,a,45,1,0,0,0,3,0,1.52,1.94,3.46,11.61,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,30,3,9,11720,8832,Leeds (Away),13
+Ndiaye,MID,Man City,5.7,4.6,2.5,a,45,0,1,0,0,0,5,1.78,1.9,3.68,17.17,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,21,1,5,9652,29500,Leeds (Away),13
+Donnarumma,GKP,Man City,5.4,6.6,1.2,a,45,0,0,0,0,0,0,0.0,0.0,0.0,15.53,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,4,0,1,8191,16415,Leeds (Away),13
+Bettinelli,GKP,Man City,4.4,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,35,40,Leeds (Away),13
+O'Reilly,DEF,Man City,6.2,7.7,1.0,a,0,0,0,0,0,0,0,0.68,1.52,2.2,5.64,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,5174,17096,Leeds (Away),13
+Guéhi,DEF,Man City,5.9,11.8,1.2,a,45,0,0,0,0,1,1,0.88,0.95,1.83,14.08,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,12,0,1,9986,29349,Leeds (Away),13
+Matheus N.,DEF,Man City,5.9,0.9,0.8,a,45,0,0,0,0,0,0,0.63,0.15,0.78,9.88,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,6,0,1,1639,1359,Leeds (Away),13
+Rúben,DEF,Man City,5.5,1.8,0.8,a,0,0,0,0,0,0,0,0.91,0.92,1.83,13.46,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,1840,7928,Leeds (Away),13
+Gvardiol,DEF,Man City,5.5,17.9,1.5,a,45,0,0,0,0,1,5,1.07,0.99,2.06,12.58,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,7,0,1,33134,51053,Leeds (Away),13
+Aït-Nouri,DEF,Man City,5.1,0.3,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,139,429,Leeds (Away),13
+Khusanov,DEF,Man City,5.3,1.2,1.8,a,45,0,0,0,0,0,0,0.34,0.08,0.42,9.06,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,8,0,1,2162,1380,Leeds (Away),13
+Alleyne,DEF,Man City,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,0,4,Leeds (Away),13
+Lewis,DEF,Man City,4.3,0.2,0.0,a,0,0,0,0,0,0,0,0.03,0.17,0.2,0.77,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,139,349,Leeds (Away),13
+Vitor Reis,DEF,Man City,4.4,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,29,48,Leeds (Away),13
+Semenyo,MID,Man City,8.1,5.0,0.0,a,0,0,0,0,0,2,3,1.47,0.34,1.81,9.09,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,424,10265,Leeds (Away),13
+Foden,MID,Man City,6.8,1.7,1.0,a,0,0,0,0,0,1,2,1.79,2.39,4.18,4.44,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,1982,14807,Leeds (Away),13
+Cherki,MID,Man City,7.7,25.7,2.5,a,0,0,0,0,0,5,2,1.87,1.97,3.84,7.74,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,19369,391212,Leeds (Away),13
+Doku,MID,Man City,7.5,3.4,2.5,a,45,0,1,0,0,1,3,2.13,1.0,3.13,6.46,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,16,0,4,12340,40573,Leeds (Away),13
+Rodrigo,MID,Man City,6.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,0,2,Leeds (Away),13
+Reijnders,MID,Man City,6.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,0,13,Leeds (Away),13
+Kovačić,MID,Man City,5.3,0.1,0.2,a,0,0,0,0,0,0,1,0.23,0.0,0.23,0.69,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,59,102,Leeds (Away),13
+Echeverri,MID,Man City,4.9,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,0,3,Leeds (Away),13
+Phillips,MID,Man City,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,0,1,Leeds (Away),13
+Mukasa,MID,Man City,4.5,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,0,66,Leeds (Away),13
+Monga,MID,Man City,4.9,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,0,3,Leeds (Away),13
+Haaland,FWD,Man City,15.7,76.0,5.2,a,45,1,0,0,0,11,0,0.95,9.08,10.03,15.46,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,30,3,8,95071,31725,Leeds (Away),13
+Anderson,MID,Man City,6.2,3.6,3.8,a,45,0,0,0,0,1,1,1.87,0.58,2.45,14.47,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,6,0,1,10844,7690,Leeds (Away),13
+Rulli,GKP,Man City,4.9,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,30,26,Leeds (Away),13
+Bouaddi,MID,Man City,5.5,0.2,2.2,a,45,0,0,0,0,0,1,0.41,0.1,0.51,5.93,0,0,0,0,0,0,1,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,4,0,1,5164,513,Leeds (Away),13
+McAidoo,MID,Man City,4.4,0.1,0.0,a,0,0,0,0,0,0,0,0.07,0.1,0.17,0.02,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,89,299,Leeds (Away),13
+Braithwaite,DEF,Man City,3.9,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,366,579,Leeds (Away),13
+Allan,MID,Man City,6.0,0.0,0.2,a,0,0,0,0,0,0,0,0.04,0.02,0.06,0.25,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,60,78,Leeds (Away),13
+Samba,MID,Man City,4.4,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,2.0,0.0,Leeds,0.0,0.0,0.0,0.0,0,0,0,76,160,Leeds (Away),13
+Tielemans,MID,Man Utd,5.6,1.1,3.5,a,11,0,0,0,0,1,1,1.23,1.04,2.27,16.62,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,6,0,1,945,3987,Newcastle (Home),13
+Baleba,MID,Man Utd,4.9,0.1,0.0,i,0,0,0,0,0,0,0,0.05,0.14,0.19,4.76,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,15,1245,Newcastle (Home),13
+Andrey Santos,MID,Man Utd,4.6,0.4,0.2,a,0,0,0,0,0,0,0,0.3,0.19,0.49,7.78,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,339,1598,Newcastle (Home),13
+Darlow,GKP,Man Utd,4.4,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,66,81,Newcastle (Home),13
+Lammens,GKP,Man Utd,4.7,6.5,1.0,a,11,0,0,0,0,0,0,0.04,0.0,0.04,24.65,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,3,0,1,1357,30571,Newcastle (Home),13
+Bayindir,GKP,Man Utd,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,0,7,Newcastle (Home),13
+Heaton,GKP,Man Utd,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,179,210,Newcastle (Home),13
+Dorgu,MID,Man Utd,5.7,0.3,4.0,a,11,0,0,0,0,1,2,0.28,1.8,2.08,6.58,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,4,0,1,895,1256,Newcastle (Home),13
+De Ligt,DEF,Man Utd,4.9,0.1,0.8,a,18,0,0,0,0,0,0,0.0,0.07,0.07,4.35,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,5,0,1,270,491,Newcastle (Home),13
+Dalot,DEF,Man Utd,4.7,1.1,0.0,a,0,0,0,0,0,0,0,0.81,0.28,1.09,21.17,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,787,5962,Newcastle (Home),13
+Maguire,DEF,Man Utd,4.5,4.1,0.5,s,0,0,0,0,0,0,1,0.54,0.8,1.34,21.77,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,258,34045,Newcastle (Home),13
+Martinez,DEF,Man Utd,4.8,0.9,0.0,a,11,0,0,0,0,0,0,0.86,0.29,1.15,14.85,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,3,0,1,527,2775,Newcastle (Home),13
+Yoro,DEF,Man Utd,4.8,0.4,-0.5,a,11,0,0,0,0,0,0,0.38,0.18,0.56,14.66,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,4,0,1,731,1600,Newcastle (Home),13
+Heaven,DEF,Man Utd,4.2,0.2,-0.2,a,0,0,0,0,0,0,0,0.04,0.12,0.16,4.95,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,117,481,Newcastle (Home),13
+Mazraoui,DEF,Man Utd,4.3,0.4,0.8,d,0,0,0,0,0,0,1,0.12,0.24,0.36,8.27,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,109,1267,Newcastle (Home),13
+Shaw,DEF,Man Utd,4.2,2.9,0.2,a,11,0,0,0,0,0,1,0.6,0.03,0.63,7.89,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,2,0,1,793,7500,Newcastle (Home),13
+Amass,DEF,Man Utd,3.9,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,287,448,Newcastle (Home),13
+Fredricson,DEF,Man Utd,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,0,8,Newcastle (Home),13
+B.Fernandes,MID,Man Utd,11.6,19.2,4.2,a,16,0,0,0,0,4,2,2.59,4.55,7.14,22.5,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,2,0,1,16842,96902,Newcastle (Home),13
+Mbeumo,MID,Man Utd,7.7,13.9,1.0,a,0,0,0,0,0,4,1,1.82,4.78,6.6,20.72,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,6381,314269,Newcastle (Home),13
+Cunha,MID,Man Utd,7.7,5.1,1.8,a,0,0,0,0,0,1,4,1.44,1.73,3.17,16.62,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,4658,48787,Newcastle (Home),13
+Rashford,MID,Man Utd,6.8,0.9,0.0,i,0,0,0,0,0,0,0,0.43,0.78,1.21,4.5,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,64,1729,Newcastle (Home),13
+Mount,MID,Man Utd,5.4,0.0,0.8,a,0,0,0,0,0,0,0,0.18,0.94,1.12,6.18,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,43,117,Newcastle (Home),13
+Amad,MID,Man Utd,5.7,0.3,1.0,a,19,0,0,0,0,0,0,0.53,1.4,1.93,10.59,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,4,0,1,653,1470,Newcastle (Home),13
+Mainoo,MID,Man Utd,5.5,1.1,2.8,a,13,0,0,0,0,0,1,0.83,0.49,1.32,17.65,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,4,0,1,1112,3139,Newcastle (Home),13
+Ugarte,MID,Man Utd,5.0,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,18,33,Newcastle (Home),13
+J.Fletcher,MID,Man Utd,4.8,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,12,14,Newcastle (Home),13
+Lacey,MID,Man Utd,4.9,0.1,0.5,a,0,0,0,0,0,0,0,0.14,0.13,0.27,1.62,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,537,470,Newcastle (Home),13
+Collyer,MID,Man Utd,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,0,5,Newcastle (Home),13
+Bendito Mantato,MID,Man Utd,4.4,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,46,356,Newcastle (Home),13
+Fletcher,MID,Man Utd,4.3,0.3,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,504,932,Newcastle (Home),13
+Šeško,FWD,Man Utd,6.8,0.9,0.0,i,0,0,0,0,0,1,0,0.01,0.39,0.4,2.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,100,1099,Newcastle (Home),13
+Zirkzee,FWD,Man Utd,5.3,0.4,2.2,a,11,0,0,0,0,1,0,0.23,0.91,1.14,4.85,0,0,0,0,0,0,1,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,5,0,1,1385,2194,Newcastle (Home),13
+Obi,FWD,Man Utd,4.5,0.6,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Newcastle,0.0,0.0,0.0,0.0,0,0,0,0,1380,Newcastle (Home),13
+N.Gonzalez,MID,Newcastle,5.5,0.2,0.8,a,0,0,0,0,0,0,1,0.64,0.05,0.69,9.7,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,130,930,Man Utd (Away),13
+Pope,GKP,Newcastle,4.8,0.8,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,493,1091,Man Utd (Away),13
+Gillespie,GKP,Newcastle,4.4,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,30,39,Man Utd (Away),13
+Jaouen,GKP,Newcastle,4.4,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,40,88,Man Utd (Away),13
+Thiaw,DEF,Newcastle,4.9,1.4,4.5,a,18,0,0,0,0,1,0,0.44,0.29,0.72,16.27,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,3,0,1,11700,2048,Man Utd (Away),13
+Schär,DEF,Newcastle,4.9,0.2,0.0,a,0,0,0,0,0,0,0,0.04,0.12,0.16,5.88,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,332,554,Man Utd (Away),13
+Botman,DEF,Newcastle,5.0,0.6,0.2,a,0,0,0,0,0,1,0,0.22,0.21,0.43,12.2,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,827,2401,Man Utd (Away),13
+Burn,DEF,Newcastle,4.8,0.7,3.2,a,13,0,0,0,0,0,0,0.06,0.3,0.36,8.15,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,4,0,1,4864,709,Man Utd (Away),13
+Hall,DEF,Newcastle,5.1,15.9,4.0,a,17,0,0,0,0,1,1,1.14,0.51,1.65,20.21,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,6,0,1,131359,27218,Man Utd (Away),13
+Livramento,DEF,Newcastle,4.8,0.1,2.0,a,0,0,0,0,0,0,1,0.01,0.0,0.01,1.7,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,1911,118,Man Utd (Away),13
+A.Murphy,DEF,Newcastle,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,0,75,Man Utd (Away),13
+Barnes,MID,Newcastle,6.1,9.0,4.8,a,19,0,0,0,0,4,3,1.14,3.27,4.41,19.98,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,5,0,1,392324,8556,Man Utd (Away),13
+Elanga,MID,Newcastle,6.0,2.2,1.2,a,13,0,0,0,0,2,0,0.44,0.89,1.33,8.75,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,4,0,1,4594,3634,Man Utd (Away),13
+J.Ramsey,MID,Newcastle,4.8,0.1,1.5,a,13,0,0,0,0,1,0,0.23,0.34,0.57,3.93,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,5,0,1,280,237,Man Utd (Away),13
+J.Murphy,MID,Newcastle,5.9,0.1,3.0,a,0,0,0,0,0,1,1,1.08,0.34,1.42,10.15,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,899,576,Man Utd (Away),13
+Joelinton,MID,Newcastle,5.4,0.0,0.0,i,0,0,0,0,0,0,0,0.11,0.16,0.27,5.6,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,4,86,Man Utd (Away),13
+L.Miley,MID,Newcastle,5.5,0.1,2.0,a,13,0,0,0,0,0,0,0.51,0.08,0.59,14.38,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,3,0,1,169,96,Man Utd (Away),13
+Willock,MID,Newcastle,5.0,0.4,3.2,a,11,0,0,0,0,2,2,0.42,2.18,2.6,14.24,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,3,0,1,2772,1514,Man Utd (Away),13
+Touré,MID,Newcastle,5.7,0.1,0.0,a,0,0,0,0,0,1,0,0.28,0.37,0.65,1.74,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,105,202,Man Utd (Away),13
+Steur,MID,Newcastle,4.7,0.1,1.0,d,0,0,0,0,0,0,0,0.12,0.06,0.18,6.19,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,52,334,Man Utd (Away),13
+Woltemade,FWD,Newcastle,5.9,0.4,0.0,u,0,0,0,0,0,0,1,0.01,0.02,0.03,0.38,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,0,231,Man Utd (Away),13
+Wissa,FWD,Newcastle,5.8,6.7,0.8,a,0,0,0,0,0,1,1,0.19,3.41,3.6,11.73,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,4064,37110,Man Utd (Away),13
+Osula,FWD,Newcastle,5.8,0.5,2.5,a,13,0,0,0,0,1,2,0.34,0.81,1.15,9.78,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,2,0,1,11726,1634,Man Utd (Away),13
+Neave,FWD,Newcastle,4.5,0.3,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,0,785,Man Utd (Away),13
+Bamba,MID,Newcastle,4.7,0.1,0.2,a,0,0,0,0,0,0,0,0.0,0.0,0.0,1.6,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,81,164,Man Utd (Away),13
+Horníček,GKP,Newcastle,5.0,1.2,4.0,a,0,0,0,0,0,0,0,0.0,0.03,0.03,20.25,0,0,0,0,0,0,0,True,,,Man Utd,0.0,0.0,0.0,0.0,0,0,0,12767,1781,Man Utd (Away),13
+Dedić,DEF,Newcastle,4.3,0.9,1.2,a,13,0,0,0,0,0,2,0.39,0.18,0.57,14.25,0,0,0,0,0,0,1,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,3,0,1,891,6285,Man Utd (Away),13
+Shahar,DEF,Newcastle,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,0,216,Man Utd (Away),13
+Fernandez-Pardo,FWD,Newcastle,5.8,0.1,0.2,i,0,0,0,0,0,0,0,0.25,0.62,0.87,5.67,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,60,460,Man Utd (Away),13
+Miley,MID,Newcastle,4.5,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,404,500,Man Utd (Away),13
+Pivas,DEF,Newcastle,4.0,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,95,59,Man Utd (Away),13
+Salia,FWD,Newcastle,4.5,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,653,1231,Man Utd (Away),13
+Mills,MID,Newcastle,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,35,54,Man Utd (Away),13
+Thompson,MID,Newcastle,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,0.0,0.0,Man Utd,0.0,0.0,0.0,0.0,0,0,0,53,63,Man Utd (Away),13
+Delap,FWD,Nott'm Forest,5.3,1.9,4.5,a,45,0,0,0,1,3,1,0.76,3.18,3.94,13.95,0,0,0,0,1,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,-6,0,0,18830,15853,Hull City (Home),13
+Muñoz,DEF,Nott'm Forest,5.2,3.9,1.8,a,45,0,0,0,1,0,2,0.87,1.1,1.97,14.06,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,8,0,1,7806,6866,Hull City (Home),13
+Sels,GKP,Nott'm Forest,5.0,1.3,1.8,a,45,0,0,5,1,0,0,0.07,0.0,0.07,16.84,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,14,0,2,6865,4266,Hull City (Home),13
+John,GKP,Nott'm Forest,4.4,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,124,170,Hull City (Home),13
+N.Williams,DEF,Nott'm Forest,4.8,4.7,1.2,a,45,0,0,0,1,1,1,1.18,1.05,2.23,16.42,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,2,0,1,9335,15417,Hull City (Home),13
+Morato,DEF,Nott'm Forest,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,0.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,0,13,Hull City (Home),13
+Milenković,DEF,Nott'm Forest,5.4,0.8,1.0,d,0,0,0,0,0,0,0,0.14,0.21,0.35,10.04,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,1787,1169,Hull City (Home),13
+Murillo,DEF,Nott'm Forest,5.5,2.0,2.0,a,45,0,0,0,1,0,1,0.68,1.29,1.97,16.84,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,4,0,1,10128,5420,Hull City (Home),13
+Aina,DEF,Nott'm Forest,4.1,1.2,0.2,a,0,0,0,0,0,0,0,0.54,0.06,0.6,6.56,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,564,5719,Hull City (Home),13
+Jair Cunha,DEF,Nott'm Forest,4.4,0.2,3.0,a,45,0,0,0,1,1,0,0.14,0.65,0.79,13.61,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,7,0,1,2398,1231,Hull City (Home),13
+Savona,DEF,Nott'm Forest,4.5,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,32,33,Hull City (Home),13
+O.Richards,DEF,Nott'm Forest,3.9,0.2,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,622,673,Hull City (Home),13
+Abbott,DEF,Nott'm Forest,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,0,206,Hull City (Home),13
+Netz,DEF,Nott'm Forest,4.4,0.0,0.2,a,0,0,0,0,0,0,0,0.03,0.0,0.03,0.66,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,50,55,Hull City (Home),13
+Bindon,DEF,Nott'm Forest,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,0,151,Hull City (Home),13
+Gibbs-White,MID,Nott'm Forest,7.9,11.6,6.5,a,45,0,1,0,1,3,4,2.7,4.1,6.8,15.7,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,19,2,6,334911,11951,Hull City (Home),13
+Hudson-Odoi,MID,Nott'm Forest,5.7,0.1,0.0,a,0,0,0,0,0,0,0,0.08,0.11,0.19,0.31,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,218,291,Hull City (Home),13
+Ndoye,MID,Nott'm Forest,5.5,0.4,0.5,a,0,0,0,0,0,2,0,1.36,2.36,3.72,9.99,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,330,3328,Hull City (Home),13
+Hutchinson,MID,Nott'm Forest,5.4,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,0,29,Hull City (Home),13
+Bakwa,MID,Nott'm Forest,5.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,0,6,Hull City (Home),13
+McAtee,MID,Nott'm Forest,5.5,0.1,2.2,d,0,0,0,0,0,0,0,1.79,1.43,3.22,14.32,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,1240,642,Hull City (Home),13
+Dominguez,MID,Nott'm Forest,4.8,0.0,0.0,i,0,0,0,0,0,0,0,0.01,0.0,0.01,0.95,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,20,167,Hull City (Home),13
+I.Sangaré,MID,Nott'm Forest,4.6,0.3,0.2,a,0,0,0,0,0,0,0,0.04,0.09,0.13,1.22,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,405,1101,Hull City (Home),13
+Yates,MID,Nott'm Forest,4.3,1.0,3.2,a,45,1,0,0,1,1,0,0.02,0.34,0.36,5.98,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,27,3,9,3818,2790,Hull City (Home),13
+Wood,FWD,Nott'm Forest,5.6,0.7,0.5,a,0,0,0,0,0,0,0,0.01,1.15,1.16,1.63,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,617,1574,Hull City (Home),13
+Igor Jesus,FWD,Nott'm Forest,5.6,1.1,2.0,a,45,0,0,0,1,2,0,0.12,1.95,2.07,6.09,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,4,0,1,7566,1405,Hull City (Home),13
+Kalimuendo,FWD,Nott'm Forest,5.3,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.03,0.03,0.58,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,72,168,Hull City (Home),13
+Schlager,MID,Nott'm Forest,4.9,0.1,3.5,a,45,0,0,0,1,0,2,1.01,0.47,1.48,13.66,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,6,0,1,1503,414,Hull City (Home),13
+Diomande,DEF,Nott'm Forest,5.3,0.5,0.2,a,45,0,0,0,1,0,0,0.02,0.23,0.25,6.76,0,0,0,0,0,0,1,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,2,0,1,525,1044,Hull City (Home),13
+Benda,GKP,Nott'm Forest,4.5,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Hull City,0.0,0.0,0.0,0.0,0,0,0,99,141,Hull City (Home),13
+Van Hecke,DEF,Spurs,5.3,24.9,4.2,a,0,0,0,0,0,2,0,0.88,1.79,2.67,13.1,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,374045,7675,Fulham (Away),13
+Tosin,DEF,Spurs,4.3,0.1,0.0,d,0,0,0,0,0,0,0,0.02,0.0,0.02,0.55,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,9,187,Fulham (Away),13
+Marmoush,FWD,Spurs,7.0,2.0,1.2,a,0,0,0,0,0,1,0,0.41,1.1,1.51,7.39,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,3236,19394,Fulham (Away),13
+Sávio,MID,Spurs,6.4,0.3,0.2,i,0,0,0,0,0,0,0,0.95,0.59,1.54,3.69,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,27,2090,Fulham (Away),13
+Tonali,MID,Spurs,5.3,1.7,1.0,a,0,0,0,0,0,0,1,1.51,0.99,2.5,12.57,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,1665,11144,Fulham (Away),13
+Vicario,GKP,Spurs,4.5,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,149,Fulham (Away),13
+Austin,GKP,Spurs,4.0,0.9,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,355,1889,Fulham (Away),13
+Kinsky,GKP,Spurs,4.5,17.7,3.8,a,0,0,0,0,0,0,0,0.0,0.0,0.0,13.1,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,76897,9119,Fulham (Away),13
+Dubravka,GKP,Spurs,3.9,13.5,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,5123,40125,Fulham (Away),13
+Senesi,DEF,Spurs,5.7,2.8,2.0,a,0,0,0,0,0,0,0,0.12,0.0,0.12,4.91,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,2961,5852,Fulham (Away),13
+Pedro Porro,DEF,Spurs,5.3,5.4,4.0,a,0,0,0,0,0,0,1,0.6,0.56,1.16,3.54,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,14789,15522,Fulham (Away),13
+Romero,DEF,Spurs,5.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,35,Fulham (Away),13
+Robertson,DEF,Spurs,4.3,3.1,3.5,a,0,0,0,0,0,0,3,1.97,0.27,2.24,10.8,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,40545,4837,Fulham (Away),13
+Van de Ven,DEF,Spurs,5.0,3.9,1.5,a,0,0,0,0,0,0,0,0.24,0.7,0.94,8.41,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,10384,7819,Fulham (Away),13
+Spence,DEF,Spurs,4.5,0.2,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,117,Fulham (Away),13
+Udogie,DEF,Spurs,4.4,0.3,1.8,a,0,0,0,0,0,0,0,0.75,0.0,0.75,1.96,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,303,528,Fulham (Away),13
+Phillips,DEF,Spurs,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,11,Fulham (Away),13
+Davies,DEF,Spurs,3.9,0.9,0.0,a,0,0,0,0,0,1,0,0.0,0.04,0.04,0.25,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,416,2769,Fulham (Away),13
+Byfield,DEF,Spurs,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,94,139,Fulham (Away),13
+Rowswell,DEF,Spurs,4.0,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,73,160,Fulham (Away),13
+Souza,DEF,Spurs,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,221,Fulham (Away),13
+Kudus,MID,Spurs,6.6,2.0,1.8,a,0,0,0,0,0,0,3,1.23,1.37,2.6,5.92,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,5438,41337,Fulham (Away),13
+Xavi,MID,Spurs,5.9,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,19,32,Fulham (Away),13
+Tel,MID,Spurs,5.6,0.2,0.2,i,0,0,0,0,0,1,0,0.53,0.66,1.19,6.5,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,18,4713,Fulham (Away),13
+Maddison,MID,Spurs,6.2,1.4,4.5,a,0,0,0,0,0,3,0,0.23,0.99,1.22,3.1,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,89656,1895,Fulham (Away),13
+Bentancur,MID,Spurs,5.4,0.1,0.8,a,0,0,0,0,0,0,0,0.19,0.46,0.65,7.19,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,106,102,Fulham (Away),13
+Odobert,MID,Spurs,5.5,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,12,15,Fulham (Away),13
+P.M.Sarr,MID,Spurs,4.9,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,65,Fulham (Away),13
+Gallagher,MID,Spurs,5.3,0.2,1.2,a,0,0,0,0,0,1,0,0.3,1.43,1.73,4.91,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,136,533,Fulham (Away),13
+Bergvall,MID,Spurs,5.3,0.1,0.2,d,0,0,0,0,0,0,0,0.3,0.12,0.42,2.57,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,9,142,Fulham (Away),13
+Kulusevski,MID,Spurs,6.5,0.0,0.5,a,0,0,0,0,0,0,0,0.05,0.05,0.1,1.06,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,354,700,Fulham (Away),13
+Gray,MID,Spurs,4.9,0.2,2.0,a,0,0,0,0,0,1,0,0.75,0.52,1.27,10.86,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,396,683,Fulham (Away),13
+Moore,MID,Spurs,5.0,0.0,0.0,u,0,0,0,0,0,0,0,0.02,0.4,0.42,3.26,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,49,Fulham (Away),13
+Olusesi,MID,Spurs,4.4,0.7,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,95,2015,Fulham (Away),13
+Fernandes,MID,Spurs,5.6,0.7,2.5,a,0,0,0,0,0,0,1,0.99,0.35,1.34,7.2,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,649,3944,Fulham (Away),13
+Solanke,FWD,Spurs,5.8,1.3,2.5,a,0,0,0,0,0,2,1,0.16,3.29,3.45,7.22,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,7136,8637,Fulham (Away),13
+Richarlison,FWD,Spurs,5.9,0.5,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,3.02,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,347,Fulham (Away),13
+Scarlett,FWD,Spurs,4.5,0.7,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,0,1742,Fulham (Away),13
+Mudryk,MID,Spurs,5.2,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.0,0.0,0.16,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,13,36,Fulham (Away),13
+Williams-Barnett,MID,Spurs,4.4,0.5,3.8,a,0,0,0,0,0,1,1,0.45,0.81,1.26,0.51,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,8036,4295,Fulham (Away),13
+Gunter,GKP,Spurs,4.0,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,True,,,Fulham,0.0,0.0,0.0,0.0,0,0,0,120,177,Fulham (Away),13
+Danso,DEF,Sunderland,5.0,0.1,0.2,a,45,0,0,0,1,0,0,0.2,0.3,0.5,9.71,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,1,0,1,169,362,Liverpool (Home),13
+Roefs,GKP,Sunderland,4.8,2.2,5.5,a,39,0,0,1,1,0,0,0.05,0.0,0.05,20.35,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,2,0,1,5462,8148,Liverpool (Home),13
+Patterson,GKP,Sunderland,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,0,147,Liverpool (Home),13
+Ellborg,GKP,Sunderland,4.4,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,280,154,Liverpool (Home),13
+Ballard,DEF,Sunderland,4.7,0.8,0.0,i,0,0,0,0,0,0,0,0.16,0.31,0.47,8.66,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,58,2761,Liverpool (Home),13
+Mukiele,DEF,Sunderland,5.3,1.4,5.2,a,45,0,0,0,1,0,0,0.51,0.91,1.42,17.23,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,10,0,3,3709,4606,Liverpool (Home),13
+Hume,DEF,Sunderland,4.1,1.5,3.8,a,45,0,1,0,1,0,1,0.48,0.61,1.09,16.02,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,12,0,4,1819,7526,Liverpool (Home),13
+Alderete,DEF,Sunderland,4.8,0.2,0.0,d,0,0,0,0,0,0,0,0.02,0.02,0.04,4.56,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,78,502,Liverpool (Home),13
+Reinildo,DEF,Sunderland,4.4,0.2,4.0,a,45,0,0,0,1,0,0,0.39,0.03,0.42,16.28,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,3,0,3,525,739,Liverpool (Home),13
+Seelt,DEF,Sunderland,4.5,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,0,2,Liverpool (Home),13
+Hjelde,DEF,Sunderland,4.0,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,0,36,Liverpool (Home),13
+O'Nien,DEF,Sunderland,3.9,2.5,3.8,a,45,0,0,0,1,0,1,0.28,0.33,0.61,8.83,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,1,0,1,6687,5800,Liverpool (Home),13
+Masuaku,DEF,Sunderland,4.0,0.1,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,0,126,Liverpool (Home),13
+Meunier,DEF,Sunderland,4.4,0.2,2.0,s,0,0,0,0,0,0,1,0.66,0.49,1.15,8.33,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,99,1614,Liverpool (Home),13
+E.Le Fée,MID,Sunderland,5.7,2.5,3.8,i,0,0,0,0,0,3,1,1.95,3.99,5.94,17.9,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,1769,68093,Liverpool (Home),13
+Diarra,MID,Sunderland,5.3,0.0,0.0,i,0,0,0,0,0,0,1,0.16,0.03,0.19,1.6,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,7,48,Liverpool (Home),13
+Xhaka,MID,Sunderland,5.3,1.9,0.2,i,0,0,0,0,0,0,1,1.82,0.15,1.97,15.75,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,71,16099,Liverpool (Home),13
+Sadiki,MID,Sunderland,4.8,0.2,2.5,a,45,0,0,0,1,0,0,0.48,0.59,1.07,17.92,0,0,0,0,1,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,4,0,0,918,1183,Liverpool (Home),13
+Adingra,MID,Sunderland,4.9,0.0,0.0,u,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,0,27,Liverpool (Home),13
+Mundle,MID,Sunderland,4.8,0.0,0.0,i,0,0,0,0,0,0,0,0.0,0.17,0.17,0.09,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,16,39,Liverpool (Home),13
+Rigg,MID,Sunderland,4.8,0.0,0.8,a,45,0,0,0,1,0,0,0.23,0.46,0.69,6.93,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,3,0,1,79,99,Liverpool (Home),13
+Talbi,MID,Sunderland,5.2,0.1,2.2,a,45,0,0,0,1,0,0,0.47,0.43,0.9,5.32,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,7,0,1,257,201,Liverpool (Home),13
+Jocelin.T,MID,Sunderland,4.9,0.0,0.2,a,0,0,0,0,0,0,0,0.03,0.0,0.03,0.47,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,39,30,Liverpool (Home),13
+N.Angulo,MID,Sunderland,4.9,0.1,0.2,a,0,0,0,0,0,1,1,0.33,0.79,1.11,6.6,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,213,433,Liverpool (Home),13
+Brobbey,FWD,Sunderland,5.6,3.5,1.0,i,0,0,0,0,0,3,1,0.13,4.21,4.34,9.58,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,217,24942,Liverpool (Home),13
+Isidor,FWD,Sunderland,5.3,0.7,3.0,a,45,1,0,0,1,2,1,0.09,2.66,2.75,9.4,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,29,2,7,1052,2266,Liverpool (Home),13
+Methalie,DEF,Sunderland,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.01,0.03,0.04,3.29,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,140,52,Liverpool (Home),13
+Ahoka,MID,Sunderland,4.4,0.2,3.0,a,45,0,0,0,1,0,0,0.11,0.34,0.45,5.2,0,0,0,0,0,0,1,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,5,0,1,1511,752,Liverpool (Home),13
+Fofana,MID,Sunderland,5.3,0.0,0.2,a,0,0,0,0,0,0,0,0.03,0.42,0.45,4.44,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,79,123,Liverpool (Home),13
+J.Angulo,FWD,Sunderland,4.4,0.6,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.15,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,1552,3070,Liverpool (Home),13
+Tutierov,MID,Sunderland,4.7,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.02,0.02,3.61,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,63,15,Liverpool (Home),13
+Browne,MID,Sunderland,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,244,50,Liverpool (Home),13
+Proctor,MID,Sunderland,4.5,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,1.0,1.0,Liverpool,0.0,0.0,0.0,0.0,0,0,0,178,8,Liverpool (Home),13
 Raya,GKP,Arsenal,6.1,44.7,6.0,a,90,0,0,2,0,0,0,0.01,0.0,0.01,5.55,1,0,0,0,0,0,1,False,0.0,1.0,Nott'm Forest,14.8,0.0,0.0,1.5,29,3,9,85847,75604,Everton (Away),7
 Arrizabalaga,GKP,Arsenal,4.9,0.1,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,124,197,Everton (Away),7
 Meslier,GKP,Arsenal,4.9,0.0,0.0,a,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,False,0.0,1.0,Nott'm Forest,0.0,0.0,0.0,0.0,0,0,0,53,97,Everton (Away),7
